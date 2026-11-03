@@ -1,0 +1,36 @@
+# Entidades
+
+Base comum das entidades do asfeiras.pt, da Lagenda e do De Caminho: câmaras, juntas, associações, organizadores,
+salas e espaços, instituições, artistas, artesãos e (como lugares) o património.
+
+Plano: https://claude.ai/artifact/HsCqoMbzNRXHsb7c7ZRn86
+
+## Os dados (`dados/`)
+
+Quatro ficheiros CSV (separador `;`, UTF-8), que se abrem no Excel:
+
+| Ficheiro | Uma linha por… |
+|---|---|
+| `entidades.csv` | entidade, com um `id` que nunca muda (`cm-<concelho>`, `jf-<dicofre CAOP 2025>`; `mae` liga a junta à câmara) |
+| `contactos.csv` | email, telefone, Facebook ou Instagram de uma entidade, com o papel e o estado (devolvido, falhou…) |
+| `historico.csv` | coisa que aconteceu com uma entidade (respondeu, resposta aplicada, newsletter, pergunta pendente…) |
+| `fontes.csv` | página de onde se recolhem eventos (agenda, RSS, iCal, newsletter, plano de feiras, regulamento) |
+
+A coluna `fonte` diz de onde veio cada linha (`asfeiras:juntas.csv`, …). Nada se apaga: uma entidade que deixe de vir
+de uma fonte fica, marcada `arquivo:`; o Git guarda todas as versões.
+
+## Ferramentas (`ferramentas/`)
+
+- `importar_asfeiras.py <pasta do ramo fonte do asfeiras>`: fase 1, câmaras e juntas (contactos, redes, respostas,
+  newsletters, agendas, emails devolvidos). Pode repetir-se sem duplicar.
+- `exportar_excel.py [saida.xlsx]`: livro Excel com uma folha por tipo de entidade, as quatro tabelas e um resumo.
+  O workflow «Excel» faz o mesmo no GitHub (separador Actions → último «Excel» → Artifacts), a cada alteração e às segundas-feiras.
+
+## Ordem da migração
+
+1. Câmaras e juntas (feito).
+2. Organizadores das feiras ligados às entidades.
+3. Exportação da base MySQL da gestão (envios, pessoas das câmaras, vendedores).
+4. Lagenda: associações, salas, instituições, artistas.
+5. De Caminho: património como lugares.
+6. Artesãos CEARTE (não contactar sem o sim do Paulo).
