@@ -1,0 +1,22 @@
+name: Excel
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+jobs:
+  excel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install openpyxl
+      - run: python3 ferramentas/exportar_excel.py entidades.xlsx
+      - uses: actions/upload-artifact@v4
+        with:
+          name: entidades-excel
+          path: entidades.xlsx
+          retention-days: 90
