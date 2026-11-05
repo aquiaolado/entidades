@@ -6985,8 +6985,10 @@ jf-160619;facebook;https://www.facebook.com/Junta-de-Freguesia-de-Sampriz-207922
 jf-160619;telefone;258455127;geral;;;;asfeiras:juntas.csv
 jf-160623;email;juntasaopedro@gmail.com;geral;;;;asfeiras:juntas.csv
 jf-160623;telefone;258453199;geral;;;;asfeiras:juntas.csv
-jf-160624;email;juntasaotome@gmail.com;geral;;;;asfeiras:juntas.csv
-jf-160624;telefone;258454486;geral;;;;asfeiras:juntas.csv
+jf-160624;email;juntadefreguesiadevadestome@gmail.com;geral;;;2026-11-05;site da junta (jf-vadesaotome.pt)
+jf-160624;email;juntasaotome@gmail.com;antigo;substituido;Endereço antigo. Devolvido a 5 nov. 2026 (550 5.1.1, conta inexistente), o site da junta indica juntadefreguesiadevadestome@gmail.com.;2026-11-05;devolução
+jf-160624;telefone;939112567;geral;;;2026-11-05;site da junta (jf-vadesaotome.pt)
+jf-160624;telefone;258454486;antigo;substituido;Telefone antigo, o site da junta indica 939112567 (5 nov. 2026).;2026-11-05;site da junta (jf-vadesaotome.pt)
 jf-160626;email;crastoruivosgrovelas@sapo.pt;geral;;;;asfeiras:juntas.csv
 jf-160626;telefone;258453191;geral;;;;asfeiras:juntas.csv
 jf-160627;email;geral@ufeareg.pt;geral;;;;asfeiras:juntas.csv
