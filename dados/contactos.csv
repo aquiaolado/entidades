@@ -5311,8 +5311,9 @@ jf-111306;telefone;261961383;geral;;;;asfeiras:juntas.csv
 jf-111310;email;geral@pontedorol.pt;geral;;;;asfeiras:juntas.csv
 jf-111310;facebook;https://www.facebook.com/freguesiapontedorol;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-111310;telefone;261331318;geral;;;;asfeiras:juntas.csv
-jf-111311;email;jframalhal@mail.telepac.pt;geral;;;;asfeiras:juntas.csv
-jf-111311;telefone;261911432;geral;;;;asfeiras:juntas.csv
+jf-111311;email;geral@jframalhal.pt;geral;;;2026-11-05;site da junta (ramalhal.freguesias.pt)
+jf-111311;email;jframalhal@mail.telepac.pt;antigo;substituido;Endereço antigo. Devolvido a 5 nov. 2026 (550, conta inexistente), o site da junta indica geral@jframalhal.pt.;2026-11-05;devolução
+jf-111311;telefone;261911432;geral;;;2026-11-05;site da junta (ramalhal.freguesias.pt)
 jf-111314;email;freguesia@saopedrodacadeira.pt;geral;;;;asfeiras:juntas.csv
 jf-111314;facebook;https://www.facebook.com/freguesia.spc;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-111314;telefone;261857109;geral;;;;asfeiras:juntas.csv
