@@ -6992,7 +6992,8 @@ jf-160626;telefone;258453191;geral;;;;asfeiras:juntas.csv
 jf-160627;email;geral@ufeareg.pt;geral;;;;asfeiras:juntas.csv
 jf-160627;facebook;https://www.facebook.com/UF-Entre-Ambos-os-Rios-Ermida-e-Germil-104103725155277;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-160627;telefone;918503109;geral;;;;asfeiras:juntas.csv
-jf-160628;email;uniaofreguesiaspbarca@sapo.pt;geral;;;;asfeiras:juntas.csv
+jf-160628;email;geral@uf-pontedabarca.pt;geral;;;;asfeiras:juntas.csv
+jf-160628;email;uniaofreguesiaspbarca@sapo.pt;antigo;substituido;Endereço antigo. Aviso automático da junta a 5 nov. 2026: descontinuado, usar geral@uf-pontedabarca.pt.;2026-11-05;aviso da junta
 jf-160628;facebook;https://www.facebook.com/jf.pontebarca;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-160628;telefone;258453795;geral;;;;asfeiras:juntas.csv
 jf-160629;email;juftouvedo@gmail.com;geral;;;;asfeiras:juntas.csv
