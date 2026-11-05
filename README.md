@@ -12,7 +12,7 @@ Quatro ficheiros CSV (separador `;`, UTF-8), que se abrem no Excel:
 | Ficheiro | Uma linha por… |
 |---|---|
 | `entidades.csv` | entidade, com um `id` que nunca muda (`cm-<concelho>`, `jf-<dicofre CAOP 2025>`; `mae` liga a junta à câmara) |
-| `contactos.csv` | email, telefone, Facebook ou Instagram de uma entidade, com o papel e o estado (devolvido, falhou…) |
+| `contactos.csv` | email, telefone, Facebook ou Instagram de uma entidade, com o papel e o estado (devolvido, falhou, nao_enviar = pediu para não receber emails…) |
 | `historico.csv` | coisa que aconteceu com uma entidade (respondeu, resposta aplicada, newsletter, pergunta pendente…) |
 | `fontes.csv` | página de onde se recolhem eventos (agenda, RSS, iCal, newsletter, plano de feiras, regulamento) |
 

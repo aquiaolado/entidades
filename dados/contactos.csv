@@ -1291,7 +1291,7 @@ jf-010516;facebook;https://www.facebook.com/profile.php?id=61557540714737;oficia
 jf-010516;telefone;234943400;geral;;;;asfeiras:juntas.csv
 jf-010517;email;geral.fgloriavcruz@gmail.com;geral;;;;asfeiras:juntas.csv
 jf-010517;telefone;234427065;geral;;;;asfeiras:juntas.csv
-jf-010602;email;jf.fornos@gmail.com;geral;;;;asfeiras:juntas.csv
+jf-010602;email;jf.fornos@gmail.com;geral;nao_enviar;Pediu a 5 nov. 2026 para não receber emails do asfeiras.pt (servidor/privado/nao_enviar.csv). Não usar para envios de nenhum site.;2026-11-05;asfeiras:juntas.csv
 jf-010602;facebook;https://www.facebook.com/juntafreguesiafornos;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-010602;telefone;934003505;geral;;;;asfeiras:juntas.csv
 jf-010606;email;juntadereal@gmail.com;geral;;;;asfeiras:juntas.csv
