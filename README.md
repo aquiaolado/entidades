@@ -28,6 +28,8 @@ de uma fonte fica, marcada `arquivo:`; o Git guarda todas as versões.
   (workflow «NIPC», `recolha/nipc/adjudicantes_base.csv`). Só escreve cruzamentos únicos com o dígito de controlo
   certo; os duvidosos ficam em `dados/nipc_a_rever.csv`. Um NIPC já na base nunca é mudado.
 - `exportar_excel.py [saida.xlsx]`: livro Excel com uma folha por tipo de entidade, as quatro tabelas e um resumo.
+  Corre-se no PC (`pip install openpyxl` uma vez, depois `python ferramentas/exportar_excel.py entidades.xlsx`).
+  Não há workflow no GitHub: lá gastava minutos pagos (decisão do Paulo, 6/11/2026: nada no GitHub a custar dinheiro).
   O workflow «Excel» faz o mesmo no GitHub, só à mão (Actions → «Excel» → Run workflow → Artifacts), porque gasta minutos pagos.
 
 ## Ordem da migração
