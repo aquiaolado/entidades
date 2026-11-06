@@ -115,6 +115,13 @@ for o in J('comum/organizadores.json', 'organizadores'):
                     'distrito': distritos.get(chave(conc), ''), 'site': o.get('site', ''), 'sites': ';'.join(o.get('sites') or []),
                     'nota': ('tipo na recolha: ' + o['tipo']) if o.get('tipo') else '', 'atualizado_em': HOJE,
                     'fonte': ORIGEM + ':comum/organizadores.json'})
+        # contactos que a recolha encontrou (ex.: contacto_organizador do feiras.csv); só para fichas novas:
+        # as câmaras e juntas já têm os seus contactos (importar_asfeiras.py)
+        for canal, k in (('email', 'emails'), ('telefone', 'telefones'), ('rede', 'redes')):
+            for v in o.get(k) or []:
+                c = ('instagram' if 'instagram.com' in v else 'facebook') if canal == 'rede' else canal
+                cont.append({'entidade': alvo, 'canal': c, 'valor': v, 'papel': 'organizador', 'visto_em': o.get('visto_ultimo', ''),
+                             'fonte': ORIGEM + ':comum/organizadores.json'})
     fon.append({'entidade': alvo, 'tipo': 'recolha: ' + ', '.join(o.get('sites') or []), 'url': o.get('site') or o.get('exemplo', ''), 'estado': 'ativo' if any((o.get('agora') or {}).values()) else 'sem nada agora',
                 'nota': nota, 'visto_em': o.get('visto_ultimo', ''), 'fonte': ORIGEM + ':comum/organizadores.json'})
 
