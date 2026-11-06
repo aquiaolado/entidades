@@ -23,6 +23,10 @@ de uma fonte fica, marcada `arquivo:`; o Git guarda todas as versões.
 
 - `importar_asfeiras.py <pasta do ramo fonte do asfeiras>`: fase 1, câmaras e juntas (contactos, redes, respostas,
   newsletters, agendas, emails devolvidos). Pode repetir-se sem duplicar.
+- `importar_nipc.py <adjudicantes_base.csv>`: põe o NIPC (coluna `nipc`) nas câmaras e juntas, cruzando pelo nome
+  com as entidades adjudicantes do Portal BASE dos contratos públicos (dados abertos). O ficheiro vem do asfeiras
+  (workflow «NIPC», `recolha/nipc/adjudicantes_base.csv`). Só escreve cruzamentos únicos com o dígito de controlo
+  certo; os duvidosos ficam em `dados/nipc_a_rever.csv`. Um NIPC já na base nunca é mudado.
 - `exportar_excel.py [saida.xlsx]`: livro Excel com uma folha por tipo de entidade, as quatro tabelas e um resumo.
   O workflow «Excel» faz o mesmo no GitHub (separador Actions → último «Excel» → Artifacts), a cada alteração e às segundas-feiras.
 

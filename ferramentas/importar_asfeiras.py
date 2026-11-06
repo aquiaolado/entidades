@@ -209,6 +209,11 @@ def juntar(nome, novas, chave_linha):
             a['nota'] = (a.get('nota', '') + '; já não vem do asfeiras em ' + HOJE).strip('; ')
             a['fonte'] = 'arquivo:' + a['fonte']
         fica += sumiram
+        # o que não vem do asfeiras (ex.: o NIPC, de importar_nipc.py) passa para a linha nova
+        nipc = {a['id']: a.get('nipc', '') for a in antigas if a.get('nipc')}
+        for n in novas:
+            if not n.get('nipc') and n['id'] in nipc:
+                n['nipc'] = nipc[n['id']]
     linhas = sorted(fica + novas, key=chave_linha)
     escrever_tabela(nome, linhas)
     return len(novas), len(fica)
