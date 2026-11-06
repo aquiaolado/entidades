@@ -34,6 +34,9 @@ de uma fonte fica, marcada `arquivo:`; o Git guarda todas as versões.
   `recinto-<concelho>-<nome>`, «a confirmar»; quem organiza liga-se à câmara, à junta ou à sala que já está na base, ou
   fica `org-<nome>`, com uma linha «recolha: <sites>» em `fontes.csv`. A coluna `sites` diz onde aparece. Corre sozinho
   no fim de cada «Agenda cultural» do asfeiras (no PC do Paulo), que grava aqui o resultado. Pode repetir-se sem duplicar.
+  Lykeion (6/11/2026): as 1 253 instituições do universo académico (`cultura/universo_academico.csv`) entram como
+  `ac-<id>` (tipo `instituicao`, casa-mãe em `mae`); a faculdade, o centro de I&D ou a universidade que publica eventos
+  liga-se a essa ficha (campo `instituicao` do registo, ou nome/sigla) em vez de ganhar uma `org-…` repetida.
 - `exportar_excel.py [saida.xlsx]`: livro Excel com uma folha por tipo de entidade, as quatro tabelas e um resumo.
   Corre-se no PC (`pip install openpyxl` uma vez, depois `python ferramentas/exportar_excel.py entidades.xlsx`).
   Não há workflow no GitHub: lá gastava minutos pagos (decisão do Paulo, 6/11/2026: nada no GitHub a custar dinheiro).

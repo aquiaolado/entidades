@@ -8,10 +8,14 @@ Lê (sem alterar nada no asfeiras):
 - cultura/diretorio.json: o diretório das salas da Lagenda (OpenStreetMap, Câmara de Lisboa, museus, Rede de Teatros…);
 - comum/lugares.json: todos os lugares onde já houve alguma coisa (registo_comum.py do asfeiras): salas dos eventos,
   recintos das feiras…, «a confirmar», com os sites onde aparecem;
-- comum/organizadores.json: quem organiza ou publica (câmaras, juntas, associações, faculdades, salas…).
+- comum/organizadores.json: quem organiza ou publica (câmaras, juntas, associações, faculdades, salas…);
+- cultura/universo_academico.csv: as instituições da ciência do país (Lykeion: universidades, politécnicos, faculdades,
+  centros de I&D, laboratórios, academias…), com id «ac-<id do universo>» e a casa-mãe em «mae».
 
 As salas ficam com o id «sala-<id da Lagenda>»; os recintos com o id do registo («recinto-<concelho>-<nome>»).
 Um organizador que já é uma câmara, uma junta ou uma sala da base não se repete: ganha só a linha em fontes.csv.
+Uma faculdade, um centro de I&D ou outra instituição do universo académico liga-se à ficha «ac-…» (pelo campo
+«instituicao» que o registo comum lhe dá, ou pelo nome ou sigla), em vez de ganhar uma «org-…» repetida (6/11/2026).
 Os outros ficam com o id «org-<nome>».
 Corre no fim de cada agenda cultural (workflow «Agenda cultural» do asfeiras, no PC do Paulo) e pode repetir-se
 sem duplicar. Como no importar_asfeiras.py, nada se perde: o que deixa de vir fica, marcado «arquivo:».
@@ -25,7 +29,7 @@ if len(sys.argv) != 2:
 F = sys.argv[1]
 HOJE = datetime.date.today().isoformat()
 ORIGEM = 'comum'
-MINHAS = ('comum:', 'lagenda:')  # 'lagenda:' = linhas da primeira versão (importar_lagenda.py), substituídas por estas
+MINHAS = ('comum:', 'lagenda:', 'lykeion:')  # 'lagenda:' = linhas da primeira versão (importar_lagenda.py), substituídas por estas
 
 
 def J(p, k):
@@ -45,6 +49,27 @@ for x in base:
 distritos = {chave(x['concelho']): x['distrito'] for x in camaras.values()}
 
 ent, cont, fon = [], [], []
+
+# ---------- instituições da ciência (universo académico do Lykeion) ----------
+import csv
+try:
+    with open(os.path.join(F, 'cultura/universo_academico.csv'), encoding='utf-8-sig') as fh:
+        universo = list(csv.DictReader(fh, delimiter=';'))
+except OSError:
+    universo = []
+uni_ids = {u['id'] for u in universo}
+por_inst = {}  # nome ou sigla -> id «ac-…», para reconhecer organizadores que são instituições
+for u in universo:
+    i = 'ac-' + u['id']
+    nota = ['tipo: ' + u['tipo']] + (['ROR ' + u['ror']] if u.get('ror') else []) + (['fontes: ' + u['fontes']] if u.get('fontes') else [])
+    ent.append({'id': i, 'tipo': 'instituicao', 'nome': u['nome'], 'nome_curto': u.get('sigla') or u['nome'],
+                'mae': ('ac-' + u['pai']) if u.get('pai') in uni_ids else '', 'concelho': u.get('concelho', ''),
+                'distrito': u.get('distrito') or distritos.get(chave(u.get('concelho', '')), ''), 'site': (u.get('site') or '').strip(),
+                'sites': 'lykeion', 'nota': '; '.join(nota), 'atualizado_em': HOJE, 'fonte': 'lykeion:cultura/universo_academico.csv'})
+    por_inst.setdefault(chave(u['nome']), i)
+for u in universo:  # a sigla só se não for também o nome de outra
+    if u.get('sigla') and len(u['sigla']) >= 3:
+        por_inst.setdefault(chave(u['sigla']), 'ac-' + u['id'])
 
 # ---------- salas ----------
 por_nome = {}  # (concelho, nome) -> id da sala, para reconhecer organizadores que são salas
@@ -102,6 +127,10 @@ for o in J('comum/organizadores.json', 'organizadores'):
     if not alvo:  # «Amoreira», «Laranjeiro e Feijó»: o nome de uma junta do concelho
         so = re.sub(r'^(?:junta de )?(?:uni[ãa]o das )?freguesias?\s+(?:de|da|do|das|dos)\s+', '', nome, flags=re.I)
         alvo = juntas.get((chave(conc), chave(so)))
+    if not alvo and o.get('instituicao') in uni_ids:  # Lykeion: a instituição do universo académico
+        alvo = 'ac-' + o['instituicao']
+    if not alvo:
+        alvo = por_inst.get(chave(nome))
     if not alvo:
         alvo = por_nome.get((chave(conc), chave(nome))) or por_nome.get(('', chave(nome)))
     ag = ', '.join(f'{k} {v}' for k, v in sorted((o.get('agora') or {}).items()))
@@ -151,6 +180,7 @@ def juntar(nome, novas, chave_linha):
 n1 = juntar('entidades', ent, lambda x: (x['tipo'], x.get('concelho', ''), x['id']))
 n2 = juntar('contactos', cont, lambda x: (x['entidade'], x['canal'], x.get('papel', '')))
 n3 = juntar('fontes', fon, lambda x: (x['entidade'], x['tipo']))
+print(f'instituições da ciência (Lykeion): {len(universo)}')
 print(f'salas: {sum(1 for x in ent if x["tipo"] == "sala")}, recintos: {sum(1 for x in ent if x["tipo"] == "recinto")} ({len(dire)} do diretório, {len(regs)} do registo comum)')
-print(f'organizadores: {ligados} ligados a câmaras, juntas ou salas já na base; {novos} novos')
+print(f'organizadores: {ligados} ligados a câmaras, juntas, instituições ou salas já na base; {novos} novos')
 print(f'entidades das recolhas: {n1}  contactos: {n2}  fontes: {n3}')
