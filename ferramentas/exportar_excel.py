@@ -50,7 +50,7 @@ def vista(e):
     outros = [x['valor'] for x in cs if x['canal'] == 'email' and x is not em]
     resp = [x for x in hs if x['acao'] == 'respondeu']
     nl = next((x for x in fs if x['tipo'] == 'newsletter'), {})
-    return {'id': e['id'], 'nome': e['nome'], 'concelho': e['concelho'], 'distrito': e['distrito'], 'dicofre': e['dicofre'],
+    return {'id': e['id'], 'nome': e['nome'], 'concelho': e['concelho'], 'distrito': e['distrito'], 'dicofre': e['dicofre'], 'nipc': e.get('nipc', ''),
             'email': em.get('valor', ''), 'estado do email': em.get('estado', ''), 'outros emails': '; '.join(outros),
             'telefone': primeiro(cs, 'telefone').get('valor', ''), 'site': e['site'],
             'facebook': primeiro(cs, 'facebook', 'oficial').get('valor', ''), 'instagram': primeiro(cs, 'instagram', 'oficial').get('valor', ''),

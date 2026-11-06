@@ -5,7 +5,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DADOS = os.path.join(RAIZ, 'dados')
 
 COLUNAS = {
-    'entidades': ['id', 'tipo', 'nome', 'nome_curto', 'mae', 'concelho', 'distrito', 'dicofre', 'morada', 'codigo_postal',
+    'entidades': ['id', 'tipo', 'nome', 'nome_curto', 'mae', 'concelho', 'distrito', 'dicofre', 'nipc', 'morada', 'codigo_postal',
                   'lat', 'lon', 'site', 'sites', 'nao_contactar', 'nota', 'atualizado_em', 'fonte'],
     'contactos': ['entidade', 'canal', 'valor', 'papel', 'estado', 'nota', 'visto_em', 'fonte'],
     'historico': ['entidade', 'data', 'acao', 'nota', 'fonte'],
