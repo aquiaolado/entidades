@@ -4755,7 +4755,8 @@ jf-100401;telefone;913814481;geral;;;;asfeiras:juntas.csv
 jf-100402;email;geral@freguesia-reguengodofetal.pt;geral;;;;asfeiras:juntas.csv
 jf-100402;facebook;https://www.facebook.com/freguesia.reguengodofetal;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-100402;telefone;244705113;geral;;;;asfeiras:juntas.csv
-jf-100403;email;junta@jf-saomamede.pt;geral;;;;asfeiras:juntas.csv
+jf-100403;email;geral@jf-saomamede.pt;geral;;;;asfeiras:juntas.csv
+jf-100403;email;junta@jf-saomamede.pt;antigo;substituido;Endereço antigo. Aviso da junta a 6 nov. 2026: vai ser descontinuado, usar geral@jf-saomamede.pt.;2026-11-06;aviso da junta
 jf-100403;facebook;https://www.facebook.com/JuntaDeFreguesiaDeSaoMamede;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-100403;telefone;244704454;geral;;;;asfeiras:juntas.csv
 jf-100404;email;jfgolpilheira@mail.telepac.pt;geral;;;;asfeiras:juntas.csv
