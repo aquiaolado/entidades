@@ -1597,7 +1597,8 @@ jf-020522;email;ufsalvadaquintos@gmail.com;geral;;;;asfeiras:juntas.csv
 jf-020522;facebook;https://www.facebook.com/ufsalvadaquintos;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-020522;instagram;https://www.instagram.com/ufsalvadaquintos;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-020522;telefone;284947114;geral;;;;asfeiras:juntas.csv
-jf-020523;email;ufsvitoriaemombeja@sapo.pt;geral;;;;asfeiras:juntas.csv
+jf-020523;email;geral@ufsantavitoriaemombeja.pt;geral;;;;asfeiras:juntas.csv
+jf-020523;email;ufsvitoriaemombeja@sapo.pt;antigo;substituido;Endereço antigo. Aviso da junta a 6 nov. 2026: vai ser desativado, usar geral@ufsantavitoriaemombeja.pt.;2026-11-06;aviso da junta
 jf-020523;facebook;https://www.facebook.com/UniaodefreguesiasSantaVitoriaeMombeja;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-020523;telefone;284975184;geral;;;;asfeiras:juntas.csv
 jf-020524;email;geral.jftsb@gmail.com;geral;;;;asfeiras:juntas.csv
