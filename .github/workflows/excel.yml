@@ -1,9 +1,7 @@
 name: Excel
+# Só à mão (Actions → «Excel» → Run workflow): no GitHub gasta minutos pagos, porque o runner do PC do Paulo
+# só está registado no asfeiras (6/11/2026). O Excel atualizado também se gera com ferramentas/exportar_excel.py.
 on:
-  push:
-    branches: [main]
-  schedule:
-    - cron: '0 6 * * 1'
   workflow_dispatch:
 jobs:
   excel:
