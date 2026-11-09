@@ -3798,7 +3798,8 @@ jf-061702;telefone;239455667;geral;;;;asfeiras:juntas.csv
 jf-061703;email;geral@fpsa.pt;geral;;;;asfeiras:juntas.csv
 jf-061703;facebook;https://www.facebook.com/juntadefreguesiadepoiaresantoandre;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-061703;telefone;239421036;geral;;;;asfeiras:juntas.csv
-jf-061704;email;jfsaomiguelpoiares@hotmail.com;geral;;;;asfeiras:juntas.csv
+jf-061704;email;geral@jfsaomiguelpoiares.pt;geral;;;;asfeiras:juntas.csv
+jf-061704;email;jfsaomiguelpoiares@hotmail.com;antigo;substituido;Endereço antigo. Aviso da junta a 9 nov. 2026: deixou de funcionar, usar geral@jfsaomiguelpoiares.pt.;2026-11-09;aviso da junta
 jf-061704;facebook;https://www.facebook.com/jfsaomiguelpoiares;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-061704;instagram;https://www.instagram.com/jfsaomiguelpoiares;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-061704;telefone;239421513;geral;;;;asfeiras:juntas.csv
