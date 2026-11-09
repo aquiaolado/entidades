@@ -6523,7 +6523,8 @@ jf-141921;email;fregspedrolapasribbranca@gmail.com;geral;;;;asfeiras:juntas.csv
 jf-141921;telefone;249813939;geral;;;;asfeiras:juntas.csv
 jf-142001;email;juntafregatalaia@sapo.pt;geral;;;;asfeiras:juntas.csv
 jf-142001;telefone;249710619;geral;;;;asfeiras:juntas.csv
-jf-142002;email;jfpraiaribatejo@mail.telepac.pt;geral;;;;asfeiras:juntas.csv
+jf-142002;email;jfpraiaribatejo@mail.telepac.pt;antigo;substituido;Endereço antigo. Resposta automática da junta a 9 nov. 2026: o email passou a ser geral@jf-praiadoribatejo.pt.;2026-11-09;aviso da junta
+jf-142002;email;geral@jf-praiadoribatejo.pt;geral;;;;asfeiras:juntas.csv
 jf-142002;facebook;https://www.facebook.com/freguesia.ribatejo;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-142002;telefone;249733940;geral;;;;asfeiras:juntas.csv
 jf-142003;email;jftancos@gmail.com;geral;;;;asfeiras:juntas.csv
