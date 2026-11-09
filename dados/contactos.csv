@@ -3798,8 +3798,8 @@ jf-061702;telefone;239455667;geral;;;;asfeiras:juntas.csv
 jf-061703;email;geral@fpsa.pt;geral;;;;asfeiras:juntas.csv
 jf-061703;facebook;https://www.facebook.com/juntadefreguesiadepoiaresantoandre;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-061703;telefone;239421036;geral;;;;asfeiras:juntas.csv
-jf-061704;email;geral@jfsaomiguelpoiares.pt;geral;;;;asfeiras:juntas.csv
 jf-061704;email;jfsaomiguelpoiares@hotmail.com;antigo;substituido;Endereço antigo. Aviso da junta a 9 nov. 2026: deixou de funcionar, usar geral@jfsaomiguelpoiares.pt.;2026-11-09;aviso da junta
+jf-061704;email;geral@jfsaomiguelpoiares.pt;geral;;;;asfeiras:juntas.csv
 jf-061704;facebook;https://www.facebook.com/jfsaomiguelpoiares;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-061704;instagram;https://www.instagram.com/jfsaomiguelpoiares;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-061704;telefone;239421513;geral;;;;asfeiras:juntas.csv
@@ -9350,6 +9350,7 @@ sala-lx-jardim-botanico-de-lisboa;telefone;213 921 800;geral;;;2026-11-09;comum:
 sala-lx-jardim-botanico-tropical;telefone;213 609 660;geral;;;2026-11-09;comum:comum/lugares.json
 sala-lx-jardins-do-bombarda;telefone;964 344 093;geral;;;;comum:cultura/diretorio.json
 sala-lx-kolibri-gallery;telefone;912 429 063;geral;;;2026-11-09;comum:comum/lugares.json
+sala-lx-kunsthalle-lissabon;telefone;912 045 650;geral;;;;comum:cultura/diretorio.json
 sala-lx-levo;telefone;935 825 265;geral;;;2026-11-09;comum:comum/lugares.json
 sala-lx-lisboa-ao-vivo;telefone;967 089 462;geral;;;2026-11-09;comum:comum/lugares.json
 sala-lx-lisboa-village-underground;telefone;215 832 469;geral;;;;comum:cultura/diretorio.json
@@ -9439,23 +9440,4 @@ sala-lx-tribunal-constitucional-palacio-ratton;telefone;213 233 600;geral;;;;com
 sala-lx-trienal-de-arquitectura-de-lisboa;telefone;213 467 194;geral;;;2026-11-09;comum:comum/lugares.json
 sala-lx-universidade-lusofona;telefone;217 515 500;geral;;;2026-11-09;comum:comum/lugares.json
 sala-lx-voz-do-operario;telefone;+351 218 862 155;geral;;;2026-11-09;comum:comum/lugares.json
-sala-pt-albergaria-a-velha-cineteatro-alba;telefone;+351 234 529305;geral;;;;comum:cultura/diretorio.json
-sala-pt-aveiro-teatro-aveirense;telefone;+351 234 400 920;geral;;;;comum:cultura/diretorio.json
-sala-pt-braga-gnration;telefone;+351 253 142 200;geral;;;;comum:cultura/diretorio.json
-sala-pt-braga-theatro-circo;telefone;+351 253 203 800;geral;;;;comum:cultura/diretorio.json
-sala-pt-chaves-cineteatro-bento-martins;telefone;+351 276 333919;geral;;;;comum:cultura/diretorio.json
-sala-pt-coimbra-oficina-municipal-do-teatro-omt;telefone;+351 239 714 013;geral;;;;comum:cultura/diretorio.json
 sala-pt-coimbra-tcsb-teatro-da-cerca-de-sao-bernardo;telefone;+351 239 718 238;geral;;;;comum:cultura/diretorio.json
-sala-pt-evora-armazem-8;telefone;+351 266 043 090;geral;;;;comum:cultura/diretorio.json
-sala-pt-faro-teatro-das-figuras;telefone;"+351 289 870 077;+351 289 870 074";geral;;;;comum:cultura/diretorio.json
-sala-pt-faro-teatro-lethes;telefone;+351 289 878 908;geral;;;;comum:cultura/diretorio.json
-sala-pt-figueira-da-foz-centro-de-artes-e-espectaculos-cae;telefone;+351 233 407 200;geral;;;;comum:cultura/diretorio.json
-sala-pt-ilhavo-casa-da-cultura-de-ilhavo;telefone;+351 234 397 260;geral;;;;comum:cultura/diretorio.json
-sala-pt-leiria-teatro-jose-lucio-da-silva;telefone;+351 244 834 117;geral;;;;comum:cultura/diretorio.json
-sala-pt-leiria-teatro-miguel-franco;telefone;+351 244 839 680;geral;;;;comum:cultura/diretorio.json
-sala-pt-paredes-de-coura-centro-cultural-de-paredes-de-coura;telefone;+351 251 780 124;geral;;;;comum:cultura/diretorio.json
-sala-pt-portimao-tempo-teatro-municipal-de-portimao;telefone;+351 282 402 470;geral;;;;comum:cultura/diretorio.json
-sala-pt-porto-coliseu-porto-ageas;telefone;+351 223 394 940;geral;;;;comum:cultura/diretorio.json
-sala-pt-serpa-musiberia;telefone;+351 284 540 600;geral;;;;comum:cultura/diretorio.json
-sala-pt-viana-do-castelo-teatro-sa-de-miranda;telefone;+351258809382;geral;;;;comum:cultura/diretorio.json
-sala-pt-vila-real-teatro-municipal-de-vila-real;telefone;+351 259 320 000;geral;;;;comum:cultura/diretorio.json
