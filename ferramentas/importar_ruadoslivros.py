@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Livrarias e alfarrabistas da Rua dos Livros entram na base comum (a mesma regra das salas da Lagenda).
+"""Livrarias e alfarrabistas da Rua dos Livros entram na base comum (a mesma regra das salas da Lagenda e dos recintos do asfeiras).
 
 Uso: python3 ferramentas/importar_ruadoslivros.py [endereço ou ficheiro]
      (sem argumento lê https://ruadoslivros.com/livrarias.csv)
@@ -86,7 +86,7 @@ for l in livrarias:
                 'estado': 'vende na Rua' if n else 'só no diretório', 'nota': nota, 'visto_em': HOJE, 'fonte': ORIGEM + ':livrarias.csv'})
 
 
-# ---------- juntar com o que a base já tem (nada se perde), como no importar_lagenda.py ----------
+# ---------- juntar com o que a base já tem (nada se perde), como no importar_comum.py ----------
 def juntar(nome, novas_linhas, chave_linha):
     antigas = ler_tabela(nome)
     fica = [a for a in antigas if not a.get('fonte', '').startswith(ORIGEM + ':')]

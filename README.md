@@ -31,17 +31,22 @@ de uma fonte fica, marcada `arquivo:`; o Git guarda todas as versões.
   com as entidades adjudicantes do Portal BASE dos contratos públicos (dados abertos). O ficheiro vem do asfeiras
   (workflow «NIPC», `recolha/nipc/adjudicantes_base.csv`). Só escreve cruzamentos únicos com o dígito de controlo
   certo; os duvidosos ficam em `dados/nipc_a_rever.csv`. Um NIPC já na base nunca é mudado.
-- `importar_lagenda.py <pasta do ramo fonte do asfeiras>`: fase 2, parte da Lagenda. As salas do diretório e todas as
-  salas onde já houve um evento (`cultura/salas_recolha.json`, «a confirmar») ficam como `sala-<id da Lagenda>`; quem
-  publicou eventos (`cultura/organizadores.json`) liga-se à câmara, à junta ou à sala que já está na base, ou fica como
-  `org-<nome>`, com uma linha «eventos na Lagenda» em `fontes.csv`. Corre sozinho no fim de cada «Agenda cultural» do
-  asfeiras (no PC do Paulo), que grava aqui o resultado. Pode repetir-se sem duplicar.
+- `importar_comum.py <pasta do ramo fonte do asfeiras>`: fase 2, lugares e organizadores de todos os sites. Lê o
+  registo comum do asfeiras (`comum/lugares.json` e `comum/organizadores.json`, feitos pelo `registo_comum.py` a cada
+  recolha: salas dos eventos da Lagenda e do Lykeion, recintos das feiras do asfeiras, e o De Caminho quando existir)
+  e o diretório das salas (`cultura/diretorio.json`). Salas ficam `sala-<id da Lagenda>`, recintos
+  `recinto-<concelho>-<nome>`, «a confirmar»; quem organiza liga-se à câmara, à junta ou à sala que já está na base, ou
+  fica `org-<nome>`, com uma linha «recolha: <sites>» em `fontes.csv`. A coluna `sites` diz onde aparece. Corre sozinho
+  no fim de cada «Agenda cultural» do asfeiras (no PC do Paulo), que grava aqui o resultado. Pode repetir-se sem duplicar.
+  Lykeion (6/11/2026): as 1 253 instituições do universo académico (`cultura/universo_academico.csv`) entram como
+  `ac-<id>` (tipo `instituicao`, casa-mãe em `mae`); a faculdade, o centro de I&D ou a universidade que publica eventos
+  liga-se a essa ficha (campo `instituicao` do registo, ou nome/sigla) em vez de ganhar uma `org-…` repetida.
 - `importar_ruadoslivros.py [endereço ou ficheiro]`: livrarias e alfarrabistas do diretório da Rua dos Livros
   (`https://ruadoslivros.com/livrarias.csv`, só dados públicos). Lá, quem anuncia como livraria ou alfarrabista entra
   sozinho no diretório, «a confirmar». A livraria que já é uma entidade da base (mesmo email, mesmo site, ou mesmo nome
   no mesmo concelho, por exemplo uma sala da Lagenda) liga-se a ela com uma linha «livraria na Rua dos Livros» em
   `fontes.csv`; as outras ficam como `livraria-<slug>`. Corre no mesmo passo da «Agenda cultural» do asfeiras, a seguir
-  ao `importar_lagenda.py`. Pode repetir-se sem duplicar.
+  ao `importar_comum.py`. Pode repetir-se sem duplicar.
 - `exportar_excel.py [saida.xlsx]`: livro Excel com uma folha por tipo de entidade, as quatro tabelas e um resumo.
   Corre-se no PC (`pip install openpyxl` uma vez, depois `python ferramentas/exportar_excel.py entidades.xlsx`).
   Não há workflow no GitHub: lá gastava minutos pagos (decisão do Paulo, 6/11/2026: nada no GitHub a custar dinheiro).
@@ -50,8 +55,8 @@ de uma fonte fica, marcada `arquivo:`; o Git guarda todas as versões.
 ## Ordem da migração
 
 1. Câmaras e juntas (feito).
-2. Organizadores das feiras ligados às entidades. Salas e organizadores dos eventos da Lagenda: feito (6/11/2026,
-   `importar_lagenda.py`, todas as noites).
+2. Organizadores das feiras ligados às entidades. Lugares e organizadores de todas as recolhas (Lagenda, Lykeion,
+   feiras do asfeiras): feito (6/11/2026, `importar_comum.py`, todas as noites).
 3. Exportação da base MySQL da gestão (envios, pessoas das câmaras, vendedores).
 4. Lagenda: associações, salas, instituições, artistas.
 5. De Caminho: património como lugares.

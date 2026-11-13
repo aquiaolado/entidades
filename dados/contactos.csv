@@ -1490,7 +1490,8 @@ jf-011702;email;freguesia-couto-esteves@hotmail.com;geral;;;;asfeiras:juntas.csv
 jf-011702;telefone;234558739;geral;;;;asfeiras:juntas.csv
 jf-011704;email;jfpessegueiro@mail.telepac.pt;geral;;;;asfeiras:juntas.csv
 jf-011704;telefone;234555363;geral;;;;asfeiras:juntas.csv
-jf-011705;email;jfrocasvouga@sapo.pt;geral;;;;asfeiras:juntas.csv
+jf-011705;email;jfrocasvouga@sapo.pt;antigo;substituido;Devolvido (conta suspensa/inexistente), substituído por geral@jf-rocasdovouga.pt a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-011705;email;geral@jf-rocasdovouga.pt;geral;;;2026-11-12;https://jf-rocasdovouga.pt/contactos
 jf-011705;facebook;https://www.facebook.com/jf.rocasdovouga;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-011705;telefone;234558469;geral;;;;asfeiras:juntas.csv
 jf-011706;email;jfsevervouga@sapo.pt;geral;;;;asfeiras:juntas.csv
@@ -2124,7 +2125,8 @@ jf-030708;telefone;253503880;geral;;;;asfeiras:juntas.csv
 jf-030709;email;geral@jf-fafe.pt;geral;;;;asfeiras:juntas.csv
 jf-030709;facebook;https://www.facebook.com/jffafe;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-030709;telefone;253590399;geral;;;;asfeiras:juntas.csv
-jf-030712;email;freguesiafornelos@sapo.pt;geral;;;;asfeiras:juntas.csv
+jf-030712;email;freguesiafornelos@sapo.pt;antigo;substituido;Devolvido (conta suspensa/inexistente), substituído por freguesiadefornelos@gmail.com a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-030712;email;freguesiadefornelos@gmail.com;geral;;;2026-11-12;https://www.cm-fafe.pt/freguesia/freguesia-de-fornelos
 jf-030712;telefone;253597631;geral;;;;asfeiras:juntas.csv
 jf-030714;email;freguesiadegolaes@mail.telepac.pt;geral;;;;asfeiras:juntas.csv
 jf-030714;facebook;https://www.facebook.com/freguesiagolaes;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
@@ -3339,9 +3341,11 @@ jf-050708;facebook;https://www.facebook.com/meimoaguesthouse;outra página;;;202
 jf-050708;telefone;277377500;geral;;;;asfeiras:juntas.csv
 jf-050710;email;juntafreguesia.penamacor@gmail.com;geral;;;;asfeiras:juntas.csv
 jf-050710;telefone;277394564;geral;;;;asfeiras:juntas.csv
-jf-050711;email;jfreguesiasalvador@gmail.com;geral;;;;asfeiras:juntas.csv
+jf-050711;email;jfreguesiasalvador@gmail.com;antigo;substituido;Devolvido (conta suspensa/inexistente), substituído por juntafreguesiasalvador@gmail.com a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-050711;email;juntafreguesiasalvador@gmail.com;geral;;;2026-11-12;https://www.cm-penamacor.pt/autarquia/juntas-de-freguesia/poi/junta-de-freguesia-de-salvador
 jf-050711;telefone;277305760;geral;;;;asfeiras:juntas.csv
-jf-050712;email;freguesia.vspovoa@sapo.pt;geral;;;;asfeiras:juntas.csv
+jf-050712;email;freguesia.vspovoa@sapo.pt;antigo;substituido;Devolvido (conta suspensa/inexistente), substituído por geral@freguesia-vspovoa.pt a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-050712;email;geral@freguesia-vspovoa.pt;geral;;;2026-11-12;https://www.cm-penamacor.pt/autarquia/juntas-de-freguesia/poi/junta-de-freguesia-do-vale-da-senhora-da-povoa
 jf-050712;telefone;271010301;geral;;;;asfeiras:juntas.csv
 jf-050713;email;uniaofreguesias050713@gmail.com;geral;;;;asfeiras:juntas.csv
 jf-050713;telefone;277385400;geral;;;;asfeiras:juntas.csv
@@ -3355,7 +3359,8 @@ jf-050807;email;juntafregpnova@sapo.pt;geral;;;;asfeiras:juntas.csv
 jf-050807;telefone;274671780;geral;;;;asfeiras:juntas.csv
 jf-050808;email;jf.sobreiraalvito@gmail.com;geral;;;;asfeiras:juntas.csv
 jf-050808;telefone;274822426;geral;;;;asfeiras:juntas.csv
-jf-050901;email;freguesiacabecudo@sapo.pt;geral;;;;asfeiras:juntas.csv
+jf-050901;email;freguesiacabecudo@sapo.pt;antigo;substituido;Devolvido (conta suspensa/inexistente), substituído por jf.cabecudo@sapo.pt a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-050901;email;jf.cabecudo@sapo.pt;geral;;;2026-11-12;https://observador.pt/inovacao/eleicoes/autarquicas/castelo-branco/concelho-serta/freguesia-cabecudo/
 jf-050901;telefone;274602267;geral;;;;asfeiras:juntas.csv
 jf-050902;email;geral@freguesia-carvalhal.pt;geral;;;;asfeiras:juntas.csv
 jf-050902;facebook;https://www.facebook.com/carvalhalserta;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
@@ -3798,7 +3803,8 @@ jf-061702;telefone;239455667;geral;;;;asfeiras:juntas.csv
 jf-061703;email;geral@fpsa.pt;geral;;;;asfeiras:juntas.csv
 jf-061703;facebook;https://www.facebook.com/juntadefreguesiadepoiaresantoandre;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-061703;telefone;239421036;geral;;;;asfeiras:juntas.csv
-jf-061704;email;jfsaomiguelpoiares@hotmail.com;geral;;;;asfeiras:juntas.csv
+jf-061704;email;jfsaomiguelpoiares@hotmail.com;antigo;substituido;Endereço antigo. Aviso da junta a 9 nov. 2026: deixou de funcionar, usar geral@jfsaomiguelpoiares.pt.;2026-11-09;aviso da junta
+jf-061704;email;geral@jfsaomiguelpoiares.pt;geral;;;;asfeiras:juntas.csv
 jf-061704;facebook;https://www.facebook.com/jfsaomiguelpoiares;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-061704;instagram;https://www.instagram.com/jfsaomiguelpoiares;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-061704;telefone;239421513;geral;;;;asfeiras:juntas.csv
@@ -4755,7 +4761,8 @@ jf-100401;telefone;913814481;geral;;;;asfeiras:juntas.csv
 jf-100402;email;geral@freguesia-reguengodofetal.pt;geral;;;;asfeiras:juntas.csv
 jf-100402;facebook;https://www.facebook.com/freguesia.reguengodofetal;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-100402;telefone;244705113;geral;;;;asfeiras:juntas.csv
-jf-100403;email;junta@jf-saomamede.pt;geral;;;;asfeiras:juntas.csv
+jf-100403;email;junta@jf-saomamede.pt;antigo;substituido;Endereço antigo. Aviso da junta a 6 nov. 2026: vai ser descontinuado, usar geral@jf-saomamede.pt.;2026-11-06;aviso da junta
+jf-100403;email;geral@jf-saomamede.pt;geral;;;;asfeiras:juntas.csv
 jf-100403;facebook;https://www.facebook.com/JuntaDeFreguesiaDeSaoMamede;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-100403;telefone;244704454;geral;;;;asfeiras:juntas.csv
 jf-100404;email;jfgolpilheira@mail.telepac.pt;geral;;;;asfeiras:juntas.csv
@@ -4916,7 +4923,8 @@ jf-101402;telefone;262759142;geral;;;;asfeiras:juntas.csv
 jf-101406;email;geral@freguesiadeferrel.pt;geral;;;;asfeiras:juntas.csv
 jf-101406;facebook;https://www.facebook.com/freguesiaferrel;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-101406;telefone;262769118;geral;;;;asfeiras:juntas.csv
-jf-101407;email;freguesia.peniche@sapo.pt;geral;;;;asfeiras:juntas.csv
+jf-101407;email;freguesia.peniche@sapo.pt;antigo;substituido;Devolvido (conta suspensa/inexistente), substituído por freguesia@freguesiadepeniche.pt a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-101407;email;freguesia@freguesiadepeniche.pt;geral;;;2026-11-12;https://www.cm-peniche.pt/municipio/juntas-de-freguesia
 jf-101407;facebook;https://www.facebook.com/profile.php?id=100069003856510;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-101407;telefone;262782091;geral;;;;asfeiras:juntas.csv
 jf-101501;email;geral@freguesiadeabiul.pt;geral;;;;asfeiras:juntas.csv
@@ -5456,7 +5464,8 @@ jf-120401;telefone;268687713;geral;;;;asfeiras:juntas.csv
 jf-120402;email;geral@degolados.pt;geral;;;;asfeiras:juntas.csv
 jf-120402;facebook;https://www.facebook.com/jfdegolados;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-120402;telefone;268685153;geral;;;;asfeiras:juntas.csv
-jf-120403;email;jfregsaojoaobaptista@gmail.com;geral;;;;asfeiras:juntas.csv
+jf-120403;email;jfregsaojoaobaptista@gmail.com;antigo;substituido;Endereço antigo. Aviso da junta a 10 nov. 2026: descontinuado, usar geral@jf-sjbaptista.pt.;2026-11-10;aviso da junta
+jf-120403;email;geral@jf-sjbaptista.pt;geral;;;;asfeiras:juntas.csv
 jf-120403;facebook;https://www.facebook.com/freguesiasaojbaptista;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-120403;telefone;268689146;geral;;;;asfeiras:juntas.csv
 jf-120501;email;jfregpovoaemeadas@sapo.pt;geral;;;;asfeiras:juntas.csv
@@ -6410,7 +6419,9 @@ jf-141503;facebook;https://www.facebook.com/jfmuge;oficial;;;2026-11-01;asfeiras
 jf-141503;telefone;243581130;geral;;;;asfeiras:juntas.csv
 jf-141510,141511;email;geral@jf-gloria-granho.pt;geral;;;;asfeiras:juntas.csv
 jf-141510,141511;telefone;263595480;geral;;;;asfeiras:juntas.csv
-jf-141512,141509;email;geral@jf-salvaterra-foros.pt;geral;;;;asfeiras:juntas.csv
+jf-141512,141509;email;geral@jf-salvaterra-foros.pt;antigo;substituido;Devolvido (conta suspensa/inexistente), substituído por geral@jf-salvaterrademagos.pt,geral@jf-forosdesalvaterra.pt a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-141512,141509;email;geral@jf-salvaterrademagos.pt;geral;;;2026-11-12;https://jf-salvaterrademagos.pt/
+jf-141512,141509;email;geral@jf-forosdesalvaterra.pt;geral;;;2026-11-12;https://jf-salvaterrademagos.pt/
 jf-141512,141509;facebook;https://www.facebook.com/jfsalvaterraforos;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-141512,141509;telefone;263504415;geral;;;;asfeiras:juntas.csv
 jf-141601;email;freg.abitureiras@gmail.com;geral;;;;asfeiras:juntas.csv
@@ -6522,7 +6533,8 @@ jf-141921;email;fregspedrolapasribbranca@gmail.com;geral;;;;asfeiras:juntas.csv
 jf-141921;telefone;249813939;geral;;;;asfeiras:juntas.csv
 jf-142001;email;juntafregatalaia@sapo.pt;geral;;;;asfeiras:juntas.csv
 jf-142001;telefone;249710619;geral;;;;asfeiras:juntas.csv
-jf-142002;email;jfpraiaribatejo@mail.telepac.pt;geral;;;;asfeiras:juntas.csv
+jf-142002;email;jfpraiaribatejo@mail.telepac.pt;antigo;substituido;Endereço antigo. Resposta automática da junta a 9 nov. 2026: o email passou a ser geral@jf-praiadoribatejo.pt.;2026-11-09;aviso da junta
+jf-142002;email;geral@jf-praiadoribatejo.pt;geral;;;;asfeiras:juntas.csv
 jf-142002;facebook;https://www.facebook.com/freguesia.ribatejo;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-142002;telefone;249733940;geral;;;;asfeiras:juntas.csv
 jf-142003;email;jftancos@gmail.com;geral;;;;asfeiras:juntas.csv
@@ -6641,7 +6653,9 @@ jf-150607;instagram;https://www.instagram.com/ufbbva;oficial;;;2026-11-01;asfeir
 jf-150607;telefone;212039560;geral;;;;asfeiras:juntas.csv
 jf-150608;email;geral@uf-grsp.com;geral;;;;asfeiras:juntas.csv
 jf-150608;telefone;212892351;geral;;;;asfeiras:juntas.csv
-jf-150701;email;"geral@jf-canha.pt;executivo@jf-canha.pt";geral;falhou;envio falhou: o servidor de email respondeu: 501 5.1.3 Bad recipient address syntax em 2026-11-02;;asfeiras:juntas.csv
+jf-150701;email;"geral@jf-canha.pt;executivo@jf-canha.pt";antigo;substituido;Separador errado (ponto e vírgula) recusado pela Hostinger, substituído por dois endereços.;2026-11-12;asfeiras:juntas.csv
+jf-150701;email;geral@jf-canha.pt;geral;;;2026-11-12;asfeiras:juntas.csv
+jf-150701;email;executivo@jf-canha.pt;geral;;;2026-11-12;asfeiras:juntas.csv
 jf-150701;telefone;265897164;geral;;;;asfeiras:juntas.csv
 jf-150704;email;geral@freguesiadesarilhosgrandes.pt;geral;;;;asfeiras:juntas.csv
 jf-150704;facebook;https://www.facebook.com/SarilhosG.1848;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
@@ -7268,7 +7282,8 @@ jf-170122;facebook;https://www.facebook.com/profile.php?id=100068863554330;ofici
 jf-170122;telefone;259511820;geral;;;;asfeiras:juntas.csv
 jf-170203;email;mail@jf-beca.pt;geral;;;;asfeiras:juntas.csv
 jf-170203;telefone;276418298;geral;;;;asfeiras:juntas.csv
-jf-170208;email;jfcovasdobarroso@boticas.pt;geral;;;;asfeiras:juntas.csv
+jf-170208;email;jfcovasdobarroso@boticas.pt;antigo;substituido;Devolvido (conta suspensa/inexistente), substituído por jfcovasdobarroso@cm-boticas.pt a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-170208;email;jfcovasdobarroso@cm-boticas.pt;geral;;;2026-11-12;https://www.cm-boticas.pt/municipio/juntas-de-freguesia/covas-do-barroso
 jf-170208;telefone;276439276;geral;;;;asfeiras:juntas.csv
 jf-170210;email;couto.dornelas@sapo.pt;geral;;;;asfeiras:juntas.csv
 jf-170210;telefone;276439467;geral;;;;asfeiras:juntas.csv
@@ -7282,9 +7297,11 @@ jf-170218;email;ardaos.bobadela@gmail.com;geral;;;;asfeiras:juntas.csv
 jf-170218;telefone;276418218;geral;;;;asfeiras:juntas.csv
 jf-170219;email;jfboticasgranja@boticas.pt;geral;;;;asfeiras:juntas.csv
 jf-170219;telefone;918891007;geral;;;;asfeiras:juntas.csv
-jf-170220;email;freg-codessosocurrosfiaes@sapo.pt;geral;;;;asfeiras:juntas.csv
+jf-170220;email;freg-codessosocurrosfiaes@sapo.pt;antigo;substituido;Devolvido (conta suspensa/inexistente), substituído por jfcodessosocurrosfiaes@cm-boticas.pt a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-170220;email;jfcodessosocurrosfiaes@cm-boticas.pt;geral;;;2026-11-12;https://www.cm-boticas.pt/municipio/juntas-de-freguesia/codessoso-curros-e-fiaes-do-tamega
 jf-170220;telefone;936770692;geral;;;;asfeiras:juntas.csv
-jf-170221;email;jfvilarviveiro@boticas.pt;geral;;;;asfeiras:juntas.csv
+jf-170221;email;jfvilarviveiro@boticas.pt;antigo;substituido;Devolvido (conta suspensa/inexistente), substituído por jfvilarviveiro@cm-boticas.pt a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-170221;email;jfvilarviveiro@cm-boticas.pt;geral;;;2026-11-12;https://www.cm-boticas.pt/municipio/juntas-de-freguesia/vilar-e-viveiro
 jf-170221;telefone;276439210;geral;;;;asfeiras:juntas.csv
 jf-170301;email;juntadefreguesiadeaguasfrias@outlook.com;geral;;;;asfeiras:juntas.csv
 jf-170301;telefone;934689629;geral;;;;asfeiras:juntas.csv
@@ -7536,8 +7553,10 @@ jf-171017;email;freguesiasma@gmail.com;geral;;;;asfeiras:juntas.csv
 jf-171017;telefone;259930222;geral;;;;asfeiras:juntas.csv
 jf-171101;email;freguesiaalvacoesdocorgo@gmail.com;geral;;;;asfeiras:juntas.csv
 jf-171101;telefone;254323360;geral;;;;asfeiras:juntas.csv
-jf-171102;email;geral@junta.cumieira.com;geral;;;;asfeiras:juntas.csv
-jf-171102;telefone;259969633;geral;;;;asfeiras:juntas.csv
+jf-171102;email;geral@junta.cumieira.com;antigo;substituido;Devolvido (conta suspensa/inexistente), substituído por geral@jfcumieirasmp.pt a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-171102;email;geral@jfcumieirasmp.pt;geral;;;2026-11-12;https://www.cm-smpenaguiao.pt/freguesias/cumieira/
+jf-171102;telefone;259969633;antigo;substituido;Página da câmara dá 259968137 a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-171102;telefone;259968137;geral;;;2026-11-12;https://www.cm-smpenaguiao.pt/freguesias/cumieira/
 jf-171103;email;fregfontes@gmail.com;geral;;;;asfeiras:juntas.csv
 jf-171103;telefone;254813622;geral;;;;asfeiras:juntas.csv
 jf-171106;email;freguesiamedroes@gmail.com;geral;;;;asfeiras:juntas.csv
@@ -8074,7 +8093,8 @@ jf-181612;telefone;232728056;geral;;;;asfeiras:juntas.csv
 jf-181615;email;freguesiaserrazes@sapo.pt;geral;;;;asfeiras:juntas.csv
 jf-181615;facebook;https://www.facebook.com/Freguesia-de-Serrazes-102815961185945;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-181615;telefone;232724312;geral;;;;asfeiras:juntas.csv
-jf-181616;email;jfsul@clix.pt;geral;;;;asfeiras:juntas.csv
+jf-181616;email;jfsul@clix.pt;antigo;substituido;Devolvido (conta suspensa/inexistente), substituído por geral.jfsul@gmail.com a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-181616;email;geral.jfsul@gmail.com;geral;;;2026-11-12;https://www.cm-spsul.pt/municipio/juntas-de-freguesia/poi/junta-de-freguesia-de-sul
 jf-181616;facebook;https://www.facebook.com/juntafreguesiasul;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-181616;telefone;232731295;geral;;;;asfeiras:juntas.csv
 jf-181617;email;jfv.sps@sapo.pt;geral;;;;asfeiras:juntas.csv
@@ -8090,8 +8110,10 @@ jf-181622;email;freguesiasmartinhomoitas@hotmail.com;geral;;;;asfeiras:juntas.cs
 jf-181622;telefone;232357078;geral;;;;asfeiras:juntas.csv
 jf-181623;email;jf.sps.viseu@gmail.com;geral;;;;asfeiras:juntas.csv
 jf-181623;telefone;232723043;geral;;;;asfeiras:juntas.csv
-jf-181702;email;geral@jf-avelal.pt;geral;;;;asfeiras:juntas.csv
-jf-181702;telefone;232546032;geral;;;;asfeiras:juntas.csv
+jf-181702;email;geral@jf-avelal.pt;antigo;substituido;Devolvido (conta suspensa/inexistente), substituído por jf_avelal@hotmail.com a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-181702;email;jf_avelal@hotmail.com;geral;;;2026-11-12;https://www.cm-satao.pt/autarquia/freguesias/avelal
+jf-181702;telefone;232546032;antigo;substituido;Página da câmara dá 232546013 a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-181702;telefone;232546013;geral;;;2026-11-12;https://www.cm-satao.pt/autarquia/freguesias/avelal
 jf-181704;email;geral@jfferreiradeaves.pt;geral;;;;asfeiras:juntas.csv
 jf-181704;facebook;https://www.facebook.com/Junta-de-Freguesia-de-Ferreira-de-Aves-106178195265362;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-181704;telefone;232661117;geral;;;;asfeiras:juntas.csv
@@ -8792,7 +8814,8 @@ jf-470104;telefone;292943360;geral;;;;asfeiras:juntas.csv
 jf-470105;email;Juntafreguesia@flamengos.pt;geral;;;;asfeiras:juntas.csv
 jf-470105;facebook;https://www.facebook.com/freguesiadosflamengos;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-470105;telefone;292948180;geral;;;;asfeiras:juntas.csv
-jf-470106;email;jf-angustias@sapo.pt;geral;;;;asfeiras:juntas.csv
+jf-470106;email;jf-angustias@sapo.pt;antigo;substituido;Devolvido (conta suspensa/inexistente), substituído por freguesiaangustias@gmail.com a 2026-11-12.;2026-11-12;asfeiras:juntas.csv
+jf-470106;email;freguesiaangustias@gmail.com;geral;;;2026-11-12;https://jf-angustias.pt/contactos/
 jf-470106;facebook;https://www.facebook.com/JuntadeFreguesiadeAngustias;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 jf-470106;telefone;292293810;geral;;;;asfeiras:juntas.csv
 jf-470107;email;jfc.conceicaohorta@hotmail.com;geral;;;;asfeiras:juntas.csv
@@ -8891,259 +8914,583 @@ jf-x-sintra-s-maria-s-miguel-s-martinho-s-pedro-penaferrim;instagram;https://www
 jf-x-sintra-s-maria-s-miguel-s-martinho-s-pedro-penaferrim;telefone;219100390;geral;;;;asfeiras:juntas.csv
 jf-x-valpacos-argeriz;email;freguesia.argeriz@gmail.com;geral;;;;asfeiras:juntas.csv
 jf-x-valpacos-argeriz;telefone;278781495;geral;;;;asfeiras:juntas.csv
-sala-lx-31-arte-contemporanea;telefone;210 170 765;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-31-darmada;telefone;936 000 244;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-a-padaria-do-povo;telefone;213 620 464;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-academia-das-ciencias-de-lisboa;telefone;213 219 730;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-academia-de-santo-amaro;telefone;213 636 637;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-acervo-arte-contemporanea;telefone;213 974 325;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-apaixonarte;telefone;213 904 333;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-appleton-square;telefone;210 993 660;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-arquivo-municipal-de-lisboa;telefone;213 807 108;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-arquivo-municipal-de-lisboa-videoteca;telefone;218 170 433;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-arte-graca;telefone;965 858 009;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-atelier-mestres-1-a;telefone;936969386;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-atelier-museu-julio-pomar;telefone;215 880 793;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-atelier-natalia-gromicho;telefone;965 865 454;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-atmosfera-m;telefone;210 002 730;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-auditorio-carlos-paredes;telefone;217 123 000;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-aula-magna;telefone;210 113 406;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-b-leza;telefone;210 106 837;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-b-mad-berardo-museu-arte-deco-2;telefone;212 198 071;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-belem-clube;telefone;213 636 906;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-biblioteca-camoes;telefone;218 172 360;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-biblioteca-da-junta-de-freguesia-de-belem;telefone;210 132 330;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-biblioteca-de-alcantara;telefone;218 173 730;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-biblioteca-dos-corucheus;telefone;218 172 049;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-biblioteca-marvila;telefone;218 173 000;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-biblioteca-nacional-de-portugal;telefone;217 982 000;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-biblioteca-orlando-ribeiro;telefone;218 172 660;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-biblioteca-orlando-ribeiro-fonoteca;telefone;217 541 350;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-biblioteca-palacio-galveias;telefone;218 173 090;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-bike-a-wish;telefone;211 329 949;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-bota-anjos;telefone;913 450 743;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-boutique-da-cultura;telefone;926 830 272;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-bracoperna44;telefone;915 200 972;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-broteria;telefone;213 961 660;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-cal-centro-de-artes-de-lisboa;telefone;915 078 572;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-camb-centro-de-arte-manuel-de-brito;telefone;219 369 734;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-carlos-carvalho-arte-contemporanea;telefone;217 261 831;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-carpintarias-de-sao-lazaro;telefone;213 815 891;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-casa-asia-colecao-francisco-capelo;telefone;213 240 869/87/65;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-casa-da-achada-centro-mario-dionisio;telefone;218 877 090;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-casa-da-cidadania;telefone;217 248 610;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-casa-da-liberdade-mario-cesariny;telefone;912 521 450;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-casa-de-macau;telefone;218 495 342;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-casa-do-alentejo;telefone;213 405 140;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-casa-do-artista;telefone;217 110 890;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-casa-do-comum-do-bairro-alto;telefone;213 470 626;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-casa-do-coreto;telefone;938 018 777;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-casa-fernando-pessoa;telefone;213 913 270;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-casa-museu-amalia-rodrigues;telefone;213 971 896;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-casa-museu-medeiros-e-almeida;telefone;213 547 892/215 940 440;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-casino-de-lisboa;telefone;218 929 000;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-castelo-de-sao-jorge;telefone;218 800 620;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-cemiterio-dos-prazeres;telefone;213 961 511;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-centro-cultural-cabo-verde;telefone;210 187 393;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-centro-cultural-casapiano;telefone;213 614 090;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-centro-cultural-de-belem;telefone;213 612 400;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-centro-cultural-de-carnide;telefone;931 462 210;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-centro-de-congressos-de-lisboa;telefone;213190380;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-centro-de-documentacao-do-edificio-central-do-municipio;telefone;217 989 637;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-centro-de-informacao-urbana-de-lisboa-ciul;telefone;218 172 100;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-centro-de-inovacao-da-mouraria;telefone;218 170 202;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-centro-nacional-de-cultura;telefone;213 466 722;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-centro-portugues-de-serigrafia-centro-cultural-de-belem;telefone;213 162 175;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-centro-social-de-belem;telefone;218 273 822;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-chapito;telefone;218 855 550;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-cinema-ideal;telefone;210 998 295;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-cinema-sao-jorge;telefone;213 103 400;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-cinemateca;telefone;213 596 200;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-cineteatro-capitolio-teatro-raul-solnado;telefone;211 385 340;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-clube-estefania;telefone;915 039 566;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-coliseu-dos-recreios;telefone;+351 213 240 585;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-collect;telefone;917 169 796;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-comuna-teatro-de-pesquisa;telefone;217 221 770;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-comunidade-hindu-de-portugal;telefone;217 576 524;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-consonni-radziszewski;telefone;213 901 699;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-cordoaria-nacional;telefone;213 637 635;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-corucheus-um-teatro-em-cada-bairro;telefone;umteatroemcadabairro.corucheus@cm-lisboa.pt;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-cristina-guerra-contemporary-art;telefone;213 959 559;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-culturgest;telefone;217 905 454;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-dialogue-gallery;telefone;910 860 910;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-dils-club;telefone;966 007 777;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-divisao-de-promocao-e-comunicacao-cultural;telefone;218 170 900;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-escola-de-jardinagem-e-calceteiros;telefone;218 173 143/ 48;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-escola-secundaria-maria-amalia-vaz-de-carvalho;telefone;213 841 918;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-escola-superior-de-musica-de-lisboa;telefone;210 464 800;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-espaco-bento-martins;telefone;217 121 330;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-espaco-fundacao-meo;telefone;215 003 500;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-espaco-nimas;telefone;213 574 362;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-espaco-pessoa-e-companhia;telefone;962 249 648;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-estadio-do-sport-lisboa-e-benfica;telefone;217 219 500;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-estufa-fria;telefone;213 882 278;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-fabrica-braco-de-prata;telefone;930 497 484;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-faculdade-de-belas-artes-da-universidade-de-lisboa;telefone;213 252 100;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-faculdade-de-ciencias-sociais-e-humanas-da-universidade-nova-de-lisboa;telefone;217 908 300;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-fermentage;telefone;215 846 678;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-fnac-chiado;telefone;707 313 435;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-forum-grandella;telefone;211 912 258;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-forum-lisboa;telefone;218 170 400;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-fundacao-arpad-szenes-vieira-da-silva;telefone;213 841 490;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-fundacao-calouste-gulbenkian;telefone;217 823 000;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-fundacao-carmona-e-costa;telefone;217 930 350;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-fundacao-casa-de-macau;telefone;213 223 440;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-fundacao-champalimaud;telefone;210 480 200;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-fundacao-cidade-de-lisboa;telefone;217 568 241;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-fundacao-jose-saramago;telefone;218 802 040;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-fundacao-portuguesa-das-comunicacoes-museu-das-comunicacoes;telefone;213 935 000;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-gabinete-de-estudos-olisiponenses-geo;telefone;217 701 100;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-galeria-111;telefone;217 977 418;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-antecamara;telefone;213 420 605;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-galeria-antonio-prates;telefone;213 571 167;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-arte-periferica-2;telefone;213 617 100;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-beltrao-coelho;telefone;213 122 807;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-boavista;telefone;213 476 335;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-das-salgadeiras;telefone;213 460 881;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-diferenca;telefone;213 832 193;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-filomena-soares;telefone;218 624 122;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-foco;telefone;213 425 383;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-francisco-fino;telefone;215 842 211;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-imago;telefone;910 691 277;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-galeria-miguel-nabinho;telefone;213 830 834;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-monumental;telefone;213 533 848;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-municipal-pavilhao-branco;telefone;215 891 259;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-municipal-torreao-nascente-da-cordoaria;telefone;215 830 010;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-pedro-cera;telefone;218 162 032;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-quadrum;telefone;215 830 010;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-ratton;telefone;213 460 948;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-reverso;telefone;213 951 407;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-underdogs;telefone;218 680 462;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-vera-cortes;telefone;213 950 177;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-galeria-ze-dos-bois;telefone;213 430 205;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-goethe-institut;telefone;218 824 510;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-good-company;telefone;913 814 574;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-hangar;telefone;218 871 481;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-igreja-de-nossa-senhora-de-fatima;telefone;217 928 300;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-igreja-de-santo-antonio-de-lisboa;telefone;218 869 145;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-igreja-de-sao-vicente-de-fora;telefone;218 885 652;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-instituto-cervantes;telefone;213 105 020;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-instituto-italiano-de-cultura-de-lisboa;telefone;213 884 172;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-ivens-living-real-estate;telefone;211 607 577;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-jardim-botanico-de-lisboa;telefone;213 921 800;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-jardim-botanico-tropical;telefone;213 609 660;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-jardins-do-bombarda;telefone;964 344 093;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-kolibri-gallery;telefone;912 429 063;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-kubikgallery;telefone;917 125 737;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-kunsthalle-lissabon;telefone;912 045 650;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-largo-residencias;telefone;926 235 355;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-levo;telefone;935 825 265;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-lisboa-ao-vivo;telefone;967 089 462;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-lisboa-village-underground;telefone;215 832 469;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-livraria-ze-dos-bois;telefone;213 430 205;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-lu-ca-teatro-luis-de-camoes;telefone;21 593 9100;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-lumiar-cite;telefone;217 551 570;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-lumina-galeria;telefone;919 906 172;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-luxfragil;telefone;218 820 890;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-lxfactory;telefone;213 143 399;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-maat-museu-de-arte-arquitetura-e-tecnologia;telefone;210 028 190;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-maria-matos-teatro-municipal;telefone;218 438 800;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-mercado-de-culturas;telefone;218 160 970;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-mercado-de-santa-clara;telefone;218 873 986;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-monitor-lisbon;telefone;913 840 247;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-movart;telefone;913 645 245;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-mude-museu-do-design-e-da-moda-colecao-francisco-capelo;telefone;218 171 892;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-bordalo-pinheiro;telefone;215 818 540;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-colecao-berardo-arte-moderna-e-comtemporanea;telefone;213 612 878;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-museu-da-agua;telefone;218 100 215;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-da-farmacia;telefone;213 400 600;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-da-marioneta;telefone;213 942 810;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-de-lisboa-palacio-pimenta;telefone;217 513 200;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-de-lisboa-santo-antonio;telefone;218 860 447;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-de-lisboa-teatro-romano;telefone;218 820 530;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-de-sao-roque;telefone;213 235 444;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-do-aljube-resistencia-e-liberdade;telefone;215 818 535;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-do-dinheiro;telefone;213 213 240;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-do-oriente;telefone;213 585 200;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-do-tesouro-real;telefone;211163425;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-nacional-de-arte-antiga;telefone;213 912 800;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-nacional-de-arte-contemporanea;telefone;213 432 148;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-nacional-de-etnologia;telefone;213 041 160;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-nacional-de-historia-natural-e-da-ciencia;telefone;213 921 800;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-museu-nacional-do-traje;telefone;217 567 620;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-no-no-contemporary-art-gallery;telefone;213 974 325 / 913 639 028;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-novidade-dona-ajuda;telefone;913 398 498;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-objectismo;telefone;215 917 289/ 914 024 824;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-pacos-do-concelho;telefone;213 236 200;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-padrao-dos-descobrimentos;telefone;213 031 950;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-palacio-baldaya;telefone;212 696 799;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-palacio-de-santos;telefone;937 112 787;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-palacio-de-sao-bento;telefone;213 919 574/213 919 625;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-palacio-de-vilalva-provedoria-da-justica;telefone;213 926 600;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-palacio-nacional-da-ajuda;telefone;213 637 095;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-palacio-nacional-de-belem;telefone;213 614 660;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-panteao-nacional;telefone;218 854 820;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-paraiso-45;telefone;924 937 074;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-parque-florestal-de-monsanto-centro-de-interpretacao-de-monsanto;telefone;218 170 200;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-pavilhao-31-hospital-julio-de-matos;telefone;217 917 000;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-pavilhao-carlos-lopes;telefone;210 312 700;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-pavilhao-do-conhecimento-ciencia-viva;telefone;218 917 100;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-pavilhao-juliao-sarmento;telefone;218 383 350;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-pavilhao-preto-do-museu-de-lisboa;telefone;217 513 200;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-polo-cultural-gaivotas-boavista;telefone;218 172 600;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-posto-de-informacao-e-promocao-turistica-da-madeira;telefone;924 765 221;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-praca-de-toiros-do-campo-pequeno;telefone;217 998 450;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-prosa-plataforma-cultural;telefone;917 49 89 89 / 936 36 84 50;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-quinta-alegre;telefone;218 174 040;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-quinta-conde-dos-arcos;telefone;218 173 143/48;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-quinta-pedagogica-dos-olivais;telefone;21 855 0930;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-reitoria-da-universidade-nova-de-lisboa;telefone;213 715 600;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-republica-da-musica;telefone;967 089 462;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-rua-das-gaivotas-6;telefone;210 962 355;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-rui-freire-fine-art;telefone;213 461 525;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-sala-de-cinema-fernando-lopes-campus-academico-da-universidade-lusofona;telefone;965 009 029;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-sao-luiz-teatro-municipal;telefone;213 257 640;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-sociedade-nacional-de-belas-artes;telefone;213 138 510;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-spgl-sindicato-dos-professores-da-grande-lisboa;telefone;213 819 100;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-tasca-das-artes;telefone;936 946 845;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-teatro-aberto;telefone;213 880 086;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-teatro-armando-cortez;telefone;217 110 895;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-teatro-bocage;telefone;912 449 909;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-teatro-camoes;telefone;218 923 470;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-teatro-cinearte;telefone;213 965 360;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-teatro-da-luz-dom-luiz-filipe;telefone;211 536 034;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-teatro-da-trindade-2;telefone;213 423 200;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-teatro-do-bairro;telefone;213 473 358;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-teatro-meridional;telefone;919 991 213;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-teatro-nacional-dona-maria-ii;telefone;213 250 800;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-teatro-politeama;telefone;213 405 700;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-teatro-taborda;telefone;218 854 190;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-teatro-thalia;telefone;217 811 690;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-teatro-tivoli-bbva;telefone;213 151 050;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-teatro-villaret;telefone;213 538 586;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-tokyo-rock-bar;telefone;213 462 265;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-tribunal-constitucional-palacio-ratton;telefone;213 233 600;geral;;;;lagenda:cultura/diretorio.json
-sala-lx-trienal-de-arquitectura-de-lisboa;telefone;213 467 194;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-universidade-lusofona;telefone;217 515 500;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-lx-voz-do-operario;telefone;+351 218 862 155;geral;;;2026-11-06;lagenda:cultura/salas_recolha.json
-sala-pt-albergaria-a-velha-cineteatro-alba;telefone;+351 234 529305;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-aveiro-teatro-aveirense;telefone;+351 234 400 920;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-braga-gnration;telefone;+351 253 142 200;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-braga-theatro-circo;telefone;+351 253 203 800;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-chaves-cineteatro-bento-martins;telefone;+351 276 333919;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-coimbra-oficina-municipal-do-teatro-omt;telefone;+351 239 714 013;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-coimbra-tcsb-teatro-da-cerca-de-sao-bernardo;telefone;+351 239 718 238;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-evora-armazem-8;telefone;+351 266 043 090;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-faro-teatro-das-figuras;telefone;"+351 289 870 077;+351 289 870 074";geral;;;;lagenda:cultura/diretorio.json
-sala-pt-faro-teatro-lethes;telefone;+351 289 878 908;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-figueira-da-foz-centro-de-artes-e-espectaculos-cae;telefone;+351 233 407 200;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-ilhavo-casa-da-cultura-de-ilhavo;telefone;+351 234 397 260;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-leiria-teatro-jose-lucio-da-silva;telefone;+351 244 834 117;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-leiria-teatro-miguel-franco;telefone;+351 244 839 680;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-paredes-de-coura-centro-cultural-de-paredes-de-coura;telefone;+351 251 780 124;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-portimao-tempo-teatro-municipal-de-portimao;telefone;+351 282 402 470;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-porto-coliseu-porto-ageas;telefone;+351 223 394 940;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-santa-maria-da-feira-ctal-cineteatro-antonio-lamoso;telefone;+351 256 337 060;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-serpa-musiberia;telefone;+351 284 540 600;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-viana-do-castelo-teatro-sa-de-miranda;telefone;+351258809382;geral;;;;lagenda:cultura/diretorio.json
-sala-pt-vila-real-teatro-municipal-de-vila-real;telefone;+351 259 320 000;geral;;;;lagenda:cultura/diretorio.json
+org-23-milhas;email;23milhas@cm-ilhavo.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-23-milhas;facebook;https://www.facebook.com/radiofaneca;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-23-milhas;telefone;234397260;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-a-c-r-os-bravos-da-boa-luz;email;bravosdaboaluz@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-aasm-associacao-agricola-de-sao-miguel;email;geral@aasm-cua.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-aasm-associacao-agricola-de-sao-miguel;telefone;296490000;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-acisat-associacao-empresarial-do-alto-tamega;email;geral@acisat.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-acisat-associacao-empresarial-do-alto-tamega;telefone;276332579;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-acism-associacao-comercial-e-industrial-de-mogadouro;telefone;279343565;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-acos-associacao-de-agricultores-do-sul;email;ovibeja@acos.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-acos-associacao-de-agricultores-do-sul;telefone;284310350;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-acr-os-palheiros;email;acrospalheiros@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-adapvc-associacao-para-a-protecao-do-artesanato-e-patrimonio-de-vila-d;email;geral@adapvc.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-adapvc-associacao-para-a-protecao-do-artesanato-e-patrimonio-de-vila-d;telefone;252627700;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-agrupamento-de-escuteiros-189-ilhavo;email;geral.189@escutismo.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-agrupamento-de-escuteiros-189-ilhavo;telefone;964394850;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-aldeia-do-pontido;email;aldeiapontido@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-aldeia-do-pontido;telefone;937670199;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-ambifaro-agencia-para-o-desenvolvimento-economico-de-faro;email;geral@ambifaro.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-ambifaro-agencia-para-o-desenvolvimento-economico-de-faro;telefone;289897250;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-amochaves-associacao-de-moradores-do-centro-historico-de-chaves;email;mediador.rodrigues@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-amochaves-associacao-de-moradores-do-centro-historico-de-chaves;telefone;935659764;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-apara-associacao-de-pesca-artesanal-da-ria-de-aveiro;email;apara@sapo.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-apara-associacao-de-pesca-artesanal-da-ria-de-aveiro;telefone;919891675;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-arcd-vila-nova-e-soito;email;arcdvilanova@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-arcd-vila-nova-e-soito;telefone;911107814;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-arcd-vila-nova-e-soito;telefone;935618079;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-artists-fleas;email;artistsandfleas@moces.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-artload-associacao-de-artesaos-do-concelho-de-sintra;email;sintra.artload@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-artload-associacao-de-artesaos-do-concelho-de-sintra;telefone;913932301;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-artload-associacao-de-artesaos-do-concelho-de-sintra;telefone;919755061;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-artload-associacao-de-artesaos-do-concelho-de-sintra;telefone;967356892;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-artload-associacao-de-artesaos-do-concelho-de-sintra;telefone;937764578;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-asep-associacao-de-empresas-de-paredes;email;cmparedes@cm-paredes.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-assocao-nossa-senhora-da-saude;email;jfgancaria@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-assocao-nossa-senhora-da-saude;telefone;966344789;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-a-moira;email;geral@cm-alcoutim.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-amigos-nossa-senhora-do-pranto;email;assocamigosnsp@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-amigos-nossa-senhora-do-pranto;facebook;https://www.facebook.com/profile.php?id=100089191950098;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-cegos-por-provas;email;info@cegosporprovas.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-comercial-de-agueda;telefone;234610070;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-comercial-do-distrito-de-viseu;email;geral@acdv.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-comercial-do-distrito-de-viseu;telefone;232423733;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-cultural-e-desportiva-de-valhascos;telefone;967145035;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-cultural-e-desportiva-de-valhascos;telefone;964890747;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-cultural-e-recreativa-carnaval-de-albergaria-a-velha;email;albergariacarnaval@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-de-amigos-da-senhora-do-pranto;email;assocamigosnsp@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-de-amigos-da-senhora-do-pranto;facebook;https://www.facebook.com/p/Associa%C3%A7%C3%A3o-Amigos-Nossa-Senhora-do-Pranto-100089191950098/;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-de-artesanato-magia-d-arte;email;associacaoartesanato.rmonsaraz@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-de-artesaos-do-tamega-e-sousa;email;penafiel@cm-penafiel.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-de-dinamizacao-da-baixa-pombalina;email;geral@adbaixapombalina.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-de-dinamizacao-da-baixa-pombalina;telefone;213421686;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-de-moradores-da-senhora-dos-campos;email;associacao-moradores@live.com.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-desportiva-e-recreativa-do-rio-largo;email;adriolargoce@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-dos-amigos-da-praia-da-barra;email;aamigosdapraiadabarra@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-dos-amigos-da-praia-da-barra;telefone;965820244;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-dos-amigos-da-praia-da-barra-com-o-agrupamento-de-escuteiro;email;aamigosdapraiadabarra@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-dos-amigos-da-praia-da-barra-com-o-agrupamento-de-escuteiro;facebook;https://www.facebook.com/AssociacaoDosAmigosDaPraiaDaBarra;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-dos-amigos-da-praia-da-barra-com-o-agrupamento-de-escuteiro;telefone;965820244;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-empresarial-de-elvas;telefone;268639740;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-humanitaria-dos-bombeiros-voluntarios-de-albufeira;email;bvalbufeira@bv-albufeira.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-imaginamos-fazemos;email;info@imaginamosfazemos.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-in-loco;email;geral@in-loco.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-mercado-de-trocas-portugal;email;almadainforma@cma.m-almada.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-os-cardadores-de-vale-de-ilhavo;facebook;https://www.facebook.com/profile.php?id=100064319876794;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-recuperar-a-aldeia-de-torres;email;info@torresbairrada.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-recuperar-a-aldeia-de-torres;telefone;910859506;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-sao-juliao;telefone;238490210;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-social-cultural-e-desportiva-de-casal-galego;email;geral@cm-mgrande.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-terras-de-peralta;facebook;https://www.facebook.com/profile.php?id=61550712653510;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-terras-de-peralta;telefone;913249617;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-associacao-terras-de-peralta;telefone;919417546;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-bio-azorica;email;geral@bioazorica.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal;email;geral@cm-soure.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal;telefone;239506550;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-da-calheta;email;camara@cmcalheta.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-belmonte-e-empds;email;geral@cm-belmonte.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-belmonte-e-empds;telefone;275910010;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-cantanhede-com-a-empresa-municipal-inova;email;geral@cm-cantanhede.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-cantanhede-com-a-empresa-municipal-inova;telefone;231410100;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-coimbra-e-parceiros-estrategicos;facebook;https://www.facebook.com/municipiodecoimbra;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-coimbra-e-parceiros-estrategicos;instagram;https://www.instagram.com/municipiodecoimbra/;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-elvas-e-associacoes-de-cacadores;email;geral@cm-elvas.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-elvas-e-associacoes-de-cacadores;telefone;268639740;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-elvas-e-ayuntamiento-de-badajoz;email;geral@cm-elvas.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-elvas-e-ayuntamiento-de-badajoz;telefone;268639740;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-estremoz-com-a-acore-associacao-de-criadores-de-ov;email;geral@cm-estremoz.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-felgueiras-e-cooplixa-cooperativa-de-bordados-da-l;email;geral@cm-felgueiras.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-lagoa;email;expediente@cm-lagoa.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-miranda-do-douro-e-sabores-de-miranda;email;geral@cm-mdouro.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-mirandela-com-acim-e-mircom;email;geral@cm-mirandela.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-mirandela-com-acim-e-mircom;telefone;278200200;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-pombal-e-adilpom;email;geral@cm-pombal.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-santa-maria-da-feira-com-a-feira-viva-e-a-federaca;email;info@viagemmedieval.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-santa-maria-da-feira-com-a-feira-viva-e-a-federaca;telefone;915220811;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-santa-maria-da-feira-com-a-feira-viva-e-a-federaca;telefone;910469833;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-sardoal-e-tagus;email;geral@cm-sardoal.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-sardoal-e-tagus;telefone;241850000;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-serpa-cades;email;cades@cm-serpa.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-serpa-cades;telefone;284549840;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-camara-municipal-de-trancoso-e-aenebeira;email;geral@cm-trancoso.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-carla-ferreira;telefone;916419940;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-casa-do-povo-da-ponta-do-pargo;telefone;291882057;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-casa-do-povo-de-vila-nova-de-tazem;email;geral@cm-gouveia.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-casa-do-povo-do-curral-das-freiras;email;cdpcurraldasfreiras@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-casa-do-povo-do-curral-das-freiras;telefone;291712566;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-casa-do-povo-do-faial;email;geral@freguesia-faial.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-casa-do-povo-do-faial;telefone;291572444;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-casa-recreativa-macieirense;email;casarecreativamacieirense2019@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-centro-de-dia-de-sao-francisco-da-serra;telefone;924461311;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-clube-de-coleccionadores-de-gaia;email;clubecoleccionadores.gaia@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-clube-de-coleccionadores-de-gaia;telefone;966866743;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-clube-de-coleccionadores-de-gaia;telefone;222010976;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-cnema-centro-nacional-de-exposicoes-e-mercados-agricolas;email;geral@cnema.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-cnema-centro-nacional-de-exposicoes-e-mercados-agricolas;telefone;243300300;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-colegio-internacional-de-vilamoura;email;christmasfair@civ.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-colegio-internacional-de-vilamoura;telefone;289303280;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comerciantes-locais-sines;email;geral@mun-sines.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comerciantes-locais-sines;telefone;269630600;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-da-fabrica-da-igreja-de-santa-luzia;email;jfgandaras@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-da-fabrica-da-igreja-de-santa-luzia;email;freguesiaf.aroucec.ermio@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-fabrica-de-santa-maria-de-alvarelhos;email;paroquiadealvarelhos@iol.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-fabrica-de-santa-maria-de-alvarelhos;telefone;229827047;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-alijo;email;comissaodefestaspegarinhos@hotmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-alijo;email;freguesiapegarinhos@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-alijo;telefone;259645117;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-da-associacao-musical-e-desportiva-de-canecas;email;geral@cm-odivelas.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-de-2027-caldas-da-rainha;email;jfnadadouro@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-de-2027-caldas-da-rainha;telefone;262979108;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-de-nossa-senhora-da-saude-ilhavo;email;comissaodefestas.cn@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-de-nossa-senhora-da-saude-ilhavo;facebook;https://www.facebook.com/comissaodefestas.cn/;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-de-nossa-senhora-do-mar-do-bairro-piscatorio-de-sil;email;senhoradomar2025@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-de-nossa-senhora-do-rosario-ilhavo;email;paroquiadeilhavo@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-de-nossa-senhora-do-rosario-ilhavo;telefone;234070323;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-de-pegarinhos-alijo;email;comissaodefestaspegarinhos@hotmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-de-s-lourenco-guimaraes;email;jfselhogominhaes@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-de-s-lourenco-guimaraes;telefone;925415483;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-de-santo-tirso-espinho;telefone;227342059;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-de-sao-pedro-espinho;email;saopedrodespinho@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-de-sao-tiago-de-silvalde-espinho;telefone;916617418;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-do-lugar-lousa;email;jfgandaras@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-do-lugar-lousa;email;geral@jf-lousanevilarinho.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-em-honra-de-nossa-senhora-do-carmo;facebook;https://www.facebook.com/comissaofestasgafanhacarmo;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-em-honra-de-sao-salvador;email;paroquiadeilhavo@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-em-honra-de-sao-salvador;telefone;234070323;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-sesimbra;email;sesimbracontece@cm-sesimbra.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-festas-vila-do-porto;telefone;966967860;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-de-mordomos-da-festa-de-santo-antonio;telefone;238490210;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-fabrica-da-igreja-paroquial-de-sao-martinho-de-bougado;email;paroquiadatrofa@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-fabrica-da-igreja-paroquial-de-sao-martinho-de-bougado;telefone;252412883;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-fabriqueira-de-sao-martinho-de-covelas-trofa;email;paroquiadealvarelhos@iol.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-fabriqueira-de-sao-martinho-de-covelas-trofa;telefone;229827047;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-organizadora-sao-bras-de-alportel;email;geral@cm-sbras.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-comissao-organizadora-sao-bras-de-alportel;telefone;289840000;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-confraria-do-bacchus-de-albufeira;email;bacchus.albufeira@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-confraria-do-senhor-jesus-da-piedade;email;geral@cm-elvas.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-confraria-do-senhor-jesus-da-piedade;telefone;268639740;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-confraria-do-senhor-jesus-dos-navegantes-de-ilhavo;email;sjn.confraria.ilhavo@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-confraria-do-senhor-jesus-dos-navegantes-de-ilhavo;facebook;https://www.facebook.com/comissaosjn2019;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-confraria-do-senhor-jesus-dos-navegantes-de-ilhavo;telefone;912991080;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-confrariamor;email;geral@cm-camaradelobos.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-cultural-desportiva-e-recreativa-de-esporoes;email;esporoesassociacao2022@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-desporto-escolar-dge;telefone;268639740;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-direcao-regional-do-turismo-da-madeira;email;info.srtac@madeira.gov.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-direcao-regional-do-turismo-da-madeira;telefone;291145300;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-empresa-promotora-de-eventos;email;geral@jfss.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-empresa-promotora-de-eventos;telefone;265719520;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fabrica-da-igreja-paroquial;email;paroquiapaderne@gmail.telepac.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fabrica-da-igreja-paroquial;telefone;289367680;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fabrica-da-igreja-paroquial-da-guia;email;paroquiaalgoz@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fabrica-da-igreja-paroquial-da-guia;email;geral@freguesiadaguia.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fabrica-da-igreja-paroquial-da-guia;telefone;282575355;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fabrica-da-igreja-paroquial-da-guia;telefone;968444007;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fabrica-da-igreja-paroquial-da-guia;telefone;289561193;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fabrica-da-igreja-paroquial-da-guia;telefone;968343682;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fabrica-da-igreja-paroquial-de-albufeira;email;paroquia.albufeira@diocese-algarve.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fabrica-da-igreja-paroquial-de-albufeira;telefone;289589652;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fabrica-da-igreja-paroquial-de-sao-cristovao-do-muro;email;paroco.paroquiadomuro@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fabrica-da-igreja-paroquial-de-sao-cristovao-do-muro;telefone;926569152;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-feira-da-bagageira;email;feiradabagageira@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-feira-da-mala-matosinhos;email;feiradamalastore@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-feira-semanal-de-viseu;email;geral@cmviseu.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-feira-semanal-de-viseu;telefone;232427427;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-feira-viva-cultura-e-desporto-e-m;email;mercadodenatal@feiraviva.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-feira-viva-cultura-e-desporto-e-m;telefone;918671441;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-festa-das-vindimas-de-palmela;email;geral@festadasvindimas.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-festa-das-vindimas-de-palmela;telefone;212350196;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-festa-das-vindimas-de-palmela;telefone;931787373;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fiartil-feira-de-artesanato-do-estoril;email;atendimento.municipal@cm-cascais.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fiartil-feira-de-artesanato-do-estoril;telefone;214825000;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fil-feira-internacional-de-lisboa;email;fil@ccl.fil.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-fil-feira-internacional-de-lisboa;telefone;218921500;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-gabinete-de-turismo-do-montijo;email;pturismo@mun-montijo.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-gabinete-de-turismo-do-montijo;telefone;212327784;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-gabinete-do-mercado-municipal-do-montijo;email;geral@mun-montijo.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-gabinete-do-mercado-municipal-do-montijo;telefone;212327600;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-gedepa;email;casaquinhentista@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-governo-regional-da-madeira;email;dra@madeira.gov.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-governo-regional-da-madeira;telefone;291145402;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-grupo-de-folclore-de-santo-antonio-de-vagos;email;cultura@cm-vagos.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-grupo-de-folclore-de-santo-antonio-de-vagos;telefone;968564006;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-grupo-de-forcados-amadores-de-sao-mancos;telefone;967289669;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-grupo-de-jovens-contra-a-corrente;email;contracorrenteanta@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-grupo-de-jovens-de-guetim;telefone;914032036;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-grupo-desportivo-e-recreativo-de-olhos-de-agua;email;gdrolhosdeagua@hotmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-grupo-etnografico-da-gafanha-da-nazare;email;grupo.etnograf.gafanha.da.nazare@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-grupo-etnografico-da-gafanha-da-nazare;telefone;916926801;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-grupo-folclorico-e-etnografico-de-recardaes;telefone;234610070;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-grupo-folclorico-o-arrais;email;grupofolcarrais@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-guia-futebol-clube;email;fclube.guia@sapo.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-guia-futebol-clube;telefone;289562333;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-illiabum-clube;email;geral@illiabumclube.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-illiabum-clube;telefone;234099485;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-irmandade-de-sao-torcato;email;irmandadestorcato@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-irmandade-de-sao-torcato;telefone;253551150;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia;telefone;266722446;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia;telefone;266957258;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-da-conceicao-de-tavira;email;geral@jf-conceicaodetavira.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-da-conceicao-de-tavira;telefone;281370989;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-da-luz-de-tavira;email;geral@jf-luzdetavira.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-da-luz-de-tavira;telefone;281961285;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-algoso;email;gi.cmv@cm-vimioso.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-anta;telefone;227346453;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-barril-de-alva;telefone;235729096;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-bougado;email;geral@jfbougado-trofa.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-bougado;telefone;252409090;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-cabanas-de-tavira;email;geral@jf-cabanasdetavira.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-cabanas-de-tavira;telefone;281370297;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-cacarelhos;email;gi.cmv@cm-vimioso.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-coja;telefone;235721379;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-santiago;email;informacao@cm-sesimbra.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-santo-estevao;email;geral@jf-santoestevao.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-santo-estevao;telefone;281961305;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-sao-salvador;email;info@freguesiassalvador.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-sao-salvador;email;geral@freguesiassalvador.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-sao-salvador;telefone;234321725;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-sao-sebastiao;email;geral@jfss.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-sao-sebastiao;telefone;265719520;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-serzedo;telefone;227620007;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-vidago-arcosso-selhariz-e-vilarinho-das-paranhei;email;jfvidagoservicos@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-vidago-arcosso-selhariz-e-vilarinho-das-paranhei;telefone;276999461;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-vila-do-carvalho;email;geral@jfviladocarvalho.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-de-vila-do-carvalho;telefone;275332161;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-do-castelo;email;informacao@cm-sesimbra.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-do-peso;email;info@jf-peso.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-do-peso;telefone;275959266;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-sao-jacinto;email;freguesia.sj@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-de-freguesia-sao-jacinto;telefone;234331078;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-freguesia-castro-marim;email;geral@jf-castromarim.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-freguesia-castro-marim;telefone;281531138;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-freguesia-paderne-a;email;geral.freguesiapaderne@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-junta-freguesia-paderne-a;telefone;289367168;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-juntas-de-freguesia-de-jarmelo-sao-miguel-e-jarmelo-sao-pedro;email;geral@mun-guarda.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-leader-oeste;email;mercadoecoruralcadaval@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-loule-concelho-global;email;geral@cm-loule.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-mario-antunes-publicidade-eventos;email;marioantunes.publicidade@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-mario-antunes-publicidade-eventos;telefone;919914284;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-mercado-abastecedor-dos-prazeres;email;camara@cmcalheta.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-mercado-entreruas;email;entreruasmercado@hotmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-mercado-municipal-da-povoa-de-varzim;email;geral@cm-pvarzim.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-mercado-municipal-de-portalegre;email;nuno.bambulo@cm-portalegre.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-mercado-no-bairro;email;mercado.no.bairro@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-mercado-no-bairro;facebook;https://www.facebook.com/mercadonobairro/;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-mercatus-ludi-lda;email;geral@coimbracardshow.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-mordomia-de-nossa-senhora-da-nazare;email;n.senhoradanazare@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-mordomia-de-nossa-senhora-da-nazare;facebook;https://www.facebook.com/NossaSenhoraDaNazare;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-mordomia-de-nossa-senhora-da-nazare;telefone;919256626;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-mordomos-de-golfar;email;capeladegolfar@hotmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-mordomos-do-senhor-da-pedra;email;mordomossenhordapedra@hotmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-muncipio-do-fundao;telefone;275779060;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-municipio-de-alcobaca-e-mosteiro-de-alcobaca;telefone;262505120;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-municipio-de-elvas-e-escolas-locais;email;geral@cm-elvas.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-municipio-de-elvas-e-escolas-locais;telefone;268639740;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-municipio-de-lagoa;email;geral@cm-lagoa.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-municipio-de-lagoa;email;expediente@cm-lagoa.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-municipio-de-lagoa;telefone;282380400;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-municipio-do-bombarral-com-a-anp-associacao-nacional-de-produtores-de-;telefone;262609020;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-municipio-do-sabugal-e-comissoes-de-festas-das-aldeias;telefone;271751040;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-neon-run-portugal;email;neonrun@g-insport.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-neon-run-portugal;telefone;966343875;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-olas;telefone;962776128;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-paroquia-da-gafanha-da-encarnacao;email;paroquia.gafanha.encarnacao@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-paroquia-da-gafanha-da-encarnacao;telefone;234362161;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-paroquia-da-sagrada-familia-da-praia-da-barra;email;psagradafamilia@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-paroquia-da-sagrada-familia-da-praia-da-barra;facebook;https://www.facebook.com/paroquia.praiadabarra;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-paroquia-da-sagrada-familia-da-praia-da-barra-com-o-agrupamento-de-esc;email;psagradafamilia@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-paroquia-da-sagrada-familia-da-praia-da-barra-com-o-agrupamento-de-esc;facebook;https://www.facebook.com/paroquia.praiadabarra;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-paroquia-de-sao-salvador;email;paroquiadeilhavo@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-paroquia-de-sao-salvador;telefone;234070323;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-paroquia-de-sao-salvador-de-ilhavo;email;paroquiadeilhavo@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-paroquia-de-sao-salvador-de-ilhavo;telefone;234070323;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-paroquias-de-tavira;email;tavira@diocese-algarve.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-posto-municipal-de-turismo-do-seixal;email;posto.municipal.turismo@cm-seixal.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-posto-municipal-de-turismo-do-seixal;telefone;915335347;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-prazilandia-turismo-e-ambiente-e-m;email;camara@cm-castanheiradepera.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-prazilandia-turismo-e-ambiente-e-m;telefone;236430280;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-radio-alta-tensao;email;altatensaoradio@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-radio-alta-tensao;telefone;966644588;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-rancho-folclorico-de-olhos-de-agua;email;rfoa.grupo@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-rancho-folclorico-o-arrais;email;grupofolcarrais@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-rancho-regional-da-casa-do-povo-de-ilhavo;email;regionalilhavo@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-rancho-regional-da-casa-do-povo-de-ilhavo;telefone;962318662;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-rede-de-bibliotecas-de-elvas;telefone;268639740;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-servico-de-turismo;email;turismo@cm-stirso.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-servico-de-turismo;telefone;252830411;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-sociedade-campo-pequeno-s-a;email;mercadodenatal@sagrescampopequeno.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-tertulia-associacao-socio-cultural-de-aljezur;email;geral@cm-aljezur.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-tres-eventos;email;geral@jfventeira.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-tres-eventos;telefone;214985580;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uf-eiras-e-sao-paulo-de-frades;email;sede@eirasspfrades.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uf-eiras-e-sao-paulo-de-frades;telefone;239431487;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uniao-das-freguesias-de-lagoa-e-carvoeiro;email;expediente@cm-lagoa.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uniao-de-freguesias-de-amoreira-da-gandara-paredes-do-bairro-e-ancas;email;uniaofregamoreiraparedesancas@hotmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uniao-de-freguesias-de-amoreira-da-gandara-paredes-do-bairro-e-ancas;telefone;231528091;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uniao-de-freguesias-de-arcos-e-mogofores;email;ufarcosmogofores@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uniao-de-freguesias-de-arcos-e-mogofores;telefone;231511703;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uniao-de-freguesias-de-sao-mancos-e-sao-vicente-do-pigeiro;email;geral@ufsmancosvendinha.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uniao-de-freguesias-de-sao-mancos-e-sao-vicente-do-pigeiro;telefone;266722446;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uniao-de-freguesias-de-tamengos-aguim-e-ois-do-bairro;email;jftamengos.secretaria@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uniao-de-freguesias-de-tamengos-aguim-e-ois-do-bairro;telefone;231525337;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uniao-de-freguesias-de-teixoso-e-sarzedo;email;freg.teixoso@sapo.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uniao-de-freguesias-de-teixoso-e-sarzedo;telefone;275921160;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uniao-de-freguesias-do-prestimo-e-macieira-de-alcoba;email;f.prestimo.macieira@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uniao-de-freguesias-do-prestimo-e-macieira-de-alcoba;telefone;234610070;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-uniao-de-freguesias-do-prestimo-e-macieira-de-alcoba;telefone;234640294;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-vagos-sensation-gourmet;email;vsgourmet.org@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-vagos-sensation-gourmet;telefone;939208675;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-vianafestas;email;ffiam@vianafestas.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-vianafestas;telefone;258809394;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-viseu-marca-associacao-de-cultura-eventos-e-promocao;email;feira@viseumarca.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-viseu-marca-associacao-de-cultura-eventos-e-promocao;telefone;232422018;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-viseu-marca-associacao-de-cultura-eventos-e-promocao;telefone;925767098;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-viver-santarem;email;mercado@viversantarem.pt;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-viver-santarem;telefone;243248655;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-voxlaci;email;voxlaci@gmail.com;organizador;;;2026-11-13;comum:comum/organizadores.json
+org-voxlaci;telefone;925075186;organizador;;;2026-11-13;comum:comum/organizadores.json
+sala-lx-31-arte-contemporanea;telefone;210 170 765;geral;;;;comum:cultura/diretorio.json
+sala-lx-31-darmada;telefone;936 000 244;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-a-padaria-do-povo;telefone;213 620 464;geral;;;2026-11-08;comum:comum/lugares.json
+sala-lx-academia-das-ciencias-de-lisboa;telefone;213 219 730;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-academia-de-santo-amaro;telefone;213 636 637;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-acervo-arte-contemporanea;telefone;213 974 325;geral;;;;comum:cultura/diretorio.json
+sala-lx-amora-estudio;telefone;920 282 910;geral;;;2026-11-08;comum:comum/lugares.json
+sala-lx-apaixonarte;telefone;213 904 333;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-appleton-square;telefone;210 993 660;geral;;;;comum:cultura/diretorio.json
+sala-lx-arca-gallery;telefone;936 048 869;geral;;;2026-11-07;comum:comum/lugares.json
+sala-lx-arquivo-municipal-de-lisboa;telefone;213 807 108;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-arquivo-municipal-de-lisboa-fotografico;telefone;218 171 330;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-arquivo-municipal-de-lisboa-videoteca;telefone;218 170 433;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-arquivo-nacional-da-torre-do-tombo;telefone;210 037 100;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-arte-graca;telefone;965 858 009;geral;;;;comum:cultura/diretorio.json
+sala-lx-atelier-mestres-1-a;telefone;936969386;geral;;;;comum:cultura/diretorio.json
+sala-lx-atelier-museu-julio-pomar;telefone;215 880 793;geral;;;;comum:cultura/diretorio.json
+sala-lx-atmosfera-m;telefone;210 002 730;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-auditorio-carlos-paredes;telefone;217 123 000;geral;;;;comum:cultura/diretorio.json
+sala-lx-aula-magna;telefone;210 113 406;geral;;;;comum:cultura/diretorio.json
+sala-lx-b-leza;telefone;210 106 837;geral;;;2026-11-09;comum:comum/lugares.json
+sala-lx-b-mad-berardo-museu-arte-deco-2;telefone;212 198 071;geral;;;;comum:cultura/diretorio.json
+sala-lx-biblioteca-camoes;telefone;218 172 360;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-biblioteca-da-junta-de-freguesia-de-belem;telefone;210 132 330;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-biblioteca-de-alcantara;telefone;218 173 730;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-biblioteca-dos-corucheus;telefone;218 172 049;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-biblioteca-marvila;telefone;218 173 000;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-biblioteca-nacional-de-portugal;telefone;217 982 000;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-biblioteca-olivais-bedeteca;telefone;218 507 100;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-biblioteca-orlando-ribeiro;telefone;218 172 660;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-biblioteca-orlando-ribeiro-fonoteca;telefone;217 541 350;geral;;;;comum:cultura/diretorio.json
+sala-lx-biblioteca-palacio-galveias;telefone;218 173 090;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-bike-a-wish;telefone;211 329 949;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-bota-anjos;telefone;913 450 743;geral;;;;comum:cultura/diretorio.json
+sala-lx-boutique-da-cultura;telefone;926 830 272;geral;;;;comum:cultura/diretorio.json
+sala-lx-bracoperna44;telefone;915 200 972;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-broteria;telefone;213 961 660;geral;;;;comum:cultura/diretorio.json
+sala-lx-bus-paragem-cultural;telefone;218 131 190;geral;;;2026-11-07;comum:comum/lugares.json
+sala-lx-cal-centro-de-artes-de-lisboa;telefone;915 078 572;geral;;;2026-11-08;comum:comum/lugares.json
+sala-lx-camb-centro-de-arte-manuel-de-brito;telefone;219 369 734;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-carlos-carvalho-arte-contemporanea;telefone;217 261 831;geral;;;;comum:cultura/diretorio.json
+sala-lx-carpintarias-de-sao-lazaro;telefone;213 815 891;geral;;;;comum:cultura/diretorio.json
+sala-lx-casa-asia-colecao-francisco-capelo;telefone;213 240 869/87/65;geral;;;;comum:cultura/diretorio.json
+sala-lx-casa-da-achada-centro-mario-dionisio;telefone;218 877 090;geral;;;;comum:cultura/diretorio.json
+sala-lx-casa-da-cidadania;telefone;217 248 610;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-casa-do-alentejo;telefone;213 405 140;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-casa-do-artista;telefone;217 110 890;geral;;;;comum:cultura/diretorio.json
+sala-lx-casa-do-comum-do-bairro-alto;telefone;213 470 626;geral;;;;comum:cultura/diretorio.json
+sala-lx-casa-do-coreto;telefone;938 018 777;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-casa-fernando-pessoa;telefone;213 913 270;geral;;;;comum:cultura/diretorio.json
+sala-lx-casa-museu-amalia-rodrigues;telefone;213 971 896;geral;;;;comum:cultura/diretorio.json
+sala-lx-casa-museu-medeiros-e-almeida;telefone;213 547 892/215 940 440;geral;;;;comum:cultura/diretorio.json
+sala-lx-casino-de-lisboa;telefone;218 929 000;geral;;;;comum:cultura/diretorio.json
+sala-lx-castelo-de-sao-jorge;telefone;218 800 620;geral;;;;comum:cultura/diretorio.json
+sala-lx-cemiterio-dos-prazeres;telefone;213 961 511;geral;;;;comum:cultura/diretorio.json
+sala-lx-centro-cultural-cabo-verde;telefone;210 187 393;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-centro-cultural-casapiano;telefone;213 614 090;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-centro-cultural-de-belem;telefone;213 612 400;geral;;;;comum:cultura/diretorio.json
+sala-lx-centro-cultural-de-carnide;telefone;931 462 210;geral;;;;comum:cultura/diretorio.json
+sala-lx-centro-de-congressos-de-lisboa;telefone;213190380;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-centro-de-documentacao-do-edificio-central-do-municipio;telefone;217 989 637;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-centro-de-informacao-urbana-de-lisboa-ciul;telefone;218 172 100;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-centro-de-inovacao-da-mouraria;telefone;218 170 202;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-centro-nacional-de-cultura;telefone;213 466 722;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-centro-portugues-de-serigrafia-centro-cultural-de-belem;telefone;213 162 175;geral;;;;comum:cultura/diretorio.json
+sala-lx-centro-social-de-belem;telefone;218 273 822;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-chapito;telefone;218 855 550;geral;;;;comum:cultura/diretorio.json
+sala-lx-cine-theatro-gymnasio;telefone;213 430 184;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-cinema-sao-jorge;telefone;213 103 400;geral;;;;comum:cultura/diretorio.json
+sala-lx-cinemateca;telefone;213 596 200;geral;;;;comum:cultura/diretorio.json
+sala-lx-cineteatro-capitolio-teatro-raul-solnado;telefone;211 385 340;geral;;;;comum:cultura/diretorio.json
+sala-lx-clube-estefania;telefone;915 039 566;geral;;;;comum:cultura/diretorio.json
+sala-lx-colegio-almada-negreiros-universidade-nova-de-lisboa;telefone;217 908 300;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-coliseu-dos-recreios;telefone;+351 213 240 585;geral;;;;comum:cultura/diretorio.json
+sala-lx-collect;telefone;917 169 796;geral;;;2026-11-07;comum:comum/lugares.json
+sala-lx-comuna-teatro-de-pesquisa;telefone;217 221 770;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-comunidade-hindu-de-portugal;telefone;217 576 524;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-convento-de-sao-pedro-de-alcantara;telefone;213 243 930;geral;;;2026-11-06;comum:comum/lugares.json
+sala-lx-cordoaria-nacional;telefone;213 637 635;geral;;;;comum:cultura/diretorio.json
+sala-lx-corucheus-um-teatro-em-cada-bairro;telefone;umteatroemcadabairro.corucheus@cm-lisboa.pt;geral;;;;comum:cultura/diretorio.json
+sala-lx-culturgest;telefone;217 905 454;geral;;;;comum:cultura/diretorio.json
+sala-lx-dils-club;telefone;966 007 777;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-divisao-de-promocao-e-comunicacao-cultural;telefone;218 170 900;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-el-corte-ingles-sala-de-ambito-cultural;telefone;213 711 700;geral;;;;comum:cultura/diretorio.json
+sala-lx-escola-de-jardinagem-e-calceteiros;telefone;218 173 143/ 48;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-escola-secundaria-maria-amalia-vaz-de-carvalho;telefone;213 841 918;geral;;;2026-11-07;comum:comum/lugares.json
+sala-lx-escola-superior-de-musica-de-lisboa;telefone;210 464 800;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-espaco-bento-martins;telefone;217 121 330;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-espaco-cultural-das-merces;telefone;961 391 916;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-espaco-fundacao-meo;telefone;215 003 500;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-espaco-nimas;telefone;213 574 362;geral;;;;comum:cultura/diretorio.json
+sala-lx-espaco-pessoa-e-companhia;telefone;962 249 648;geral;;;2026-11-08;comum:comum/lugares.json
+sala-lx-espaco-santa-catarina;telefone;211 339 837;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-estadio-do-sport-lisboa-e-benfica;telefone;217 219 500;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-estufa-fria;telefone;213 882 278;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-fabrica-braco-de-prata;telefone;930 497 484;geral;;;;comum:cultura/diretorio.json
+sala-lx-faculdade-de-belas-artes-da-universidade-de-lisboa;telefone;213 252 100;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-faculdade-de-ciencias-sociais-e-humanas-da-universidade-nova-de-lisboa;telefone;217 908 300;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-faculdade-de-letras-da-universidade-de-lisboa;telefone;217 920 000;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-fermentage;telefone;215 846 678;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-fnac-avenida-de-roma;telefone;211536000;geral;;;2026-11-08;comum:comum/lugares.json
+sala-lx-fnac-chiado;telefone;707 313 435;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-forum-grandella;telefone;211 912 258;geral;;;;comum:cultura/diretorio.json
+sala-lx-forum-lisboa;telefone;218 170 400;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-fundacao-arpad-szenes-vieira-da-silva;telefone;213 841 490;geral;;;;comum:cultura/diretorio.json
+sala-lx-fundacao-calouste-gulbenkian;telefone;217 823 000;geral;;;;comum:cultura/diretorio.json
+sala-lx-fundacao-carmona-e-costa;telefone;217 930 350;geral;;;;comum:cultura/diretorio.json
+sala-lx-fundacao-champalimaud;telefone;210 480 200;geral;;;;comum:cultura/diretorio.json
+sala-lx-fundacao-cidade-de-lisboa;telefone;217 568 241;geral;;;;comum:cultura/diretorio.json
+sala-lx-fundacao-jose-saramago;telefone;218 802 040;geral;;;;comum:cultura/diretorio.json
+sala-lx-fundacao-portuguesa-das-comunicacoes-museu-das-comunicacoes;telefone;213 935 000;geral;;;;comum:cultura/diretorio.json
+sala-lx-gabinete-de-estudos-olisiponenses-geo;telefone;217 701 100;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-galeria-antecamara;telefone;213 420 605;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-galeria-antonio-prates;telefone;213 571 167;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-arte-periferica-2;telefone;213 617 100;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-beltrao-coelho;telefone;213 122 807;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-boavista;telefone;213 476 335;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-diferenca;telefone;213 832 193;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-filomena-soares;telefone;218 624 122;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-francisco-fino;telefone;215 842 211;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-imago;telefone;910 691 277;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-galeria-monumental;telefone;213 533 848;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-municipal-pavilhao-branco;telefone;215 891 259;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-municipal-torreao-nascente-da-cordoaria;telefone;215 830 010;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-pedro-cera;telefone;218 162 032;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-quadrum;telefone;215 830 010;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-ratton;telefone;213 460 948;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-underdogs;telefone;218 680 462;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-vera-cortes;telefone;213 950 177;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-ze-dos-bois;telefone;213 430 205;geral;;;;comum:cultura/diretorio.json
+sala-lx-goethe-institut;telefone;218 824 510;geral;;;;comum:cultura/diretorio.json
+sala-lx-good-company;telefone;913 814 574;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-hangar;telefone;218 871 481;geral;;;;comum:cultura/diretorio.json
+sala-lx-hotel-the-one-palacio-da-anunciada;telefone;210 412 300;geral;;;;comum:cultura/diretorio.json
+sala-lx-igreja-de-nossa-senhora-da-conceicao-velha;telefone;218 879 549;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-igreja-de-nossa-senhora-de-fatima;telefone;217 928 300;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-igreja-de-santo-antonio-de-lisboa;telefone;218 869 145;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-igreja-de-sao-vicente-de-fora;telefone;218 885 652;geral;;;;comum:cultura/diretorio.json
+sala-lx-instituto-cervantes;telefone;213 105 020;geral;;;;comum:cultura/diretorio.json
+sala-lx-instituto-italiano-de-cultura-de-lisboa;telefone;213 884 172;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-instituto-superior-de-psicologia-aplicada-ispa;telefone;218 811 700;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-instituto-superior-tecnico;telefone;218 417 000;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-ivens-living-real-estate;telefone;211 607 577;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-jardim-botanico-da-ajuda;telefone;213 622 503;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-jardim-botanico-de-lisboa;telefone;213 921 800;geral;;;2026-11-11;comum:comum/lugares.json
+sala-lx-jardim-botanico-tropical;telefone;213 609 660;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-jardins-do-bombarda;telefone;964 344 093;geral;;;;comum:cultura/diretorio.json
+sala-lx-kolibri-gallery;telefone;912 429 063;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-kunsthalle-lissabon;telefone;912 045 650;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-levo;telefone;935 825 265;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-lisboa-ao-vivo;telefone;967 089 462;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-lisboa-incomum;telefone;215 862 656;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-lisboa-village-underground;telefone;215 832 469;geral;;;;comum:cultura/diretorio.json
+sala-lx-livraria-tigre-de-papel;telefone;213 540 470;geral;;;2026-11-07;comum:comum/lugares.json
+sala-lx-livraria-ze-dos-bois;telefone;213 430 205;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-lu-ca-teatro-luis-de-camoes;telefone;21 593 9100;geral;;;;comum:cultura/diretorio.json
+sala-lx-lumiar-cite;telefone;217 551 570;geral;;;;comum:cultura/diretorio.json
+sala-lx-lumina-galeria;telefone;919 906 172;geral;;;2026-11-07;comum:comum/lugares.json
+sala-lx-luxfragil;telefone;218 820 890;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-lxfactory;telefone;213 143 399;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-maat-museu-de-arte-arquitetura-e-tecnologia;telefone;210 028 190;geral;;;;comum:cultura/diretorio.json
+sala-lx-malandro-do-marques;telefone;911 159 536;geral;;;2026-11-06;comum:comum/lugares.json
+sala-lx-maria-matos-teatro-municipal;telefone;218 438 800;geral;;;;comum:cultura/diretorio.json
+sala-lx-mercado-de-arroios;telefone;218 475 819;geral;;;2026-11-06;comum:comum/lugares.json
+sala-lx-mercado-de-culturas;telefone;218 160 970;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-mercado-de-santa-clara;telefone;218 873 986;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-monitor-lisbon;telefone;913 840 247;geral;;;;comum:cultura/diretorio.json
+sala-lx-mude-museu-do-design-e-da-moda-colecao-francisco-capelo;telefone;218 171 892;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-arpad-szenes-vieira-da-silva;telefone;213 880 044;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-bordalo-pinheiro;telefone;215 818 540;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-colecao-berardo-arte-moderna-e-comtemporanea;telefone;213 612 878;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-museu-da-farmacia;telefone;213 400 600;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-da-marioneta;telefone;213 942 810;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-da-saude;telefone;Alameda Santo António dos Capuchos;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-museu-de-lisboa-palacio-pimenta;telefone;217 513 200;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-de-lisboa-santo-antonio;telefone;218 860 447;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-de-lisboa-teatro-romano;telefone;218 820 530;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-de-sao-roque;telefone;213 235 444;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-do-aljube-resistencia-e-liberdade;telefone;215 818 535;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-do-dinheiro;telefone;213 213 240;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-do-oriente;telefone;213 585 200;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-do-tesouro-real;telefone;211163425;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-nacional-de-arte-antiga;telefone;213 912 800;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-nacional-de-arte-contemporanea;telefone;213 432 148;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-nacional-de-etnologia;telefone;213 041 160;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-nacional-de-historia-natural-e-da-ciencia;telefone;213 921 800;geral;;;;comum:cultura/diretorio.json
+sala-lx-museu-nacional-do-traje;telefone;217 567 620;geral;;;;comum:cultura/diretorio.json
+sala-lx-novidade-dona-ajuda;telefone;913 398 498;geral;;;;comum:cultura/diretorio.json
+sala-lx-objectismo;telefone;215 917 289/ 914 024 824;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-pacos-do-concelho;telefone;213 236 200;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-padrao-dos-descobrimentos;telefone;213 031 950;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-palacio-baldaya;telefone;212 696 799;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-palacio-de-santos;telefone;937 112 787;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-palacio-de-sao-bento;telefone;213 919 574/213 919 625;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-palacio-de-vilalva-provedoria-da-justica;telefone;213 926 600;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-palacio-nacional-da-ajuda;telefone;213 637 095;geral;;;;comum:cultura/diretorio.json
+sala-lx-palacio-nacional-de-belem;telefone;213 614 660;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-panteao-nacional;telefone;218 854 820;geral;;;;comum:cultura/diretorio.json
+sala-lx-paraiso-45;telefone;924 937 074;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-parque-das-nacoes;telefone;218 820 090;geral;;;;comum:cultura/diretorio.json
+sala-lx-parque-florestal-de-monsanto-centro-de-interpretacao-de-monsanto;telefone;218 170 200;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-pavilhao-31-hospital-julio-de-matos;telefone;217 917 000;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-pavilhao-carlos-lopes;telefone;210 312 700;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-pavilhao-do-conhecimento-ciencia-viva;telefone;218 917 100;geral;;;;comum:cultura/diretorio.json
+sala-lx-pavilhao-juliao-sarmento;telefone;218 383 350;geral;;;;comum:cultura/diretorio.json
+sala-lx-pavilhao-preto-do-museu-de-lisboa;telefone;217 513 200;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-pingo-doce-da-graca-royal-cine;telefone;938 875 453;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-polo-cultural-gaivotas-boavista;telefone;218 172 600;geral;;;;comum:cultura/diretorio.json
+sala-lx-posto-de-informacao-e-promocao-turistica-da-madeira;telefone;924 765 221;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-praca-de-toiros-do-campo-pequeno;telefone;217 998 450;geral;;;;comum:cultura/diretorio.json
+sala-lx-prosa-plataforma-cultural;telefone;917 49 89 89 / 936 36 84 50;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-quinta-alegre;telefone;218 174 040;geral;;;;comum:cultura/diretorio.json
+sala-lx-quinta-conde-dos-arcos;telefone;218 173 143/48;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-quinta-pedagogica-dos-olivais;telefone;21 855 0930;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-reitoria-da-universidade-nova-de-lisboa;telefone;213 715 600;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-republica-da-musica;telefone;967 089 462;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-rua-das-gaivotas-6;telefone;210 962 355;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-rui-freire-fine-art;telefone;213 461 525;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-sala-de-cinema-fernando-lopes-campus-academico-da-universidade-lusofona;telefone;965 009 029;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-sao-luiz-teatro-municipal;telefone;213 257 640;geral;;;;comum:cultura/diretorio.json
+sala-lx-sociedade-nacional-de-belas-artes;telefone;213 138 510;geral;;;;comum:cultura/diretorio.json
+sala-lx-spgl-sindicato-dos-professores-da-grande-lisboa;telefone;213 819 100;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-tasca-das-artes;telefone;936 946 845;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-teatro-aberto;telefone;213 880 086;geral;;;;comum:cultura/diretorio.json
+sala-lx-teatro-armando-cortez;telefone;217 110 895;geral;;;;comum:cultura/diretorio.json
+sala-lx-teatro-bocage;telefone;912 449 909;geral;;;;comum:cultura/diretorio.json
+sala-lx-teatro-camoes;telefone;218 923 470;geral;;;;comum:cultura/diretorio.json
+sala-lx-teatro-cinearte;telefone;213 965 360;geral;;;;comum:cultura/diretorio.json
+sala-lx-teatro-da-luz-dom-luiz-filipe;telefone;211 536 034;geral;;;;comum:cultura/diretorio.json
+sala-lx-teatro-da-trindade-2;telefone;213 423 200;geral;;;;comum:cultura/diretorio.json
+sala-lx-teatro-do-bairro;telefone;213 473 358;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-teatro-meridional;telefone;919 991 213;geral;;;;comum:cultura/diretorio.json
+sala-lx-teatro-nacional-dona-maria-ii;telefone;213 250 800;geral;;;;comum:cultura/diretorio.json
+sala-lx-teatro-politeama;telefone;213 405 700;geral;;;;comum:cultura/diretorio.json
+sala-lx-teatro-taborda;telefone;218 854 190;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-teatro-thalia;telefone;217 811 690;geral;;;;comum:cultura/diretorio.json
+sala-lx-teatro-tivoli-bbva;telefone;213 151 050;geral;;;;comum:cultura/diretorio.json
+sala-lx-teatro-villaret;telefone;213 538 586;geral;;;;comum:cultura/diretorio.json
+sala-lx-tokyo-rock-bar;telefone;213 462 265;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-tribunal-constitucional-palacio-ratton;telefone;213 233 600;geral;;;;comum:cultura/diretorio.json
+sala-lx-trienal-de-arquitectura-de-lisboa;telefone;213 467 194;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-universidade-lusofona;telefone;217 515 500;geral;;;2026-11-13;comum:comum/lugares.json
+sala-lx-voz-do-operario;telefone;+351 218 862 155;geral;;;2026-11-13;comum:comum/lugares.json
+sala-pt-coimbra-tcsb-teatro-da-cerca-de-sao-bernardo;telefone;+351 239 718 238;geral;;;;comum:cultura/diretorio.json
