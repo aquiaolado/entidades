@@ -28,7 +28,7 @@ ac-catolica-biomedical-research-centre;recolha: lykeion;https://cbr.fm.ucp.pt/;s
 ac-cba;recolha: lykeion;https://cba.uac.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-13";2026-11-13;comum:comum/organizadores.json
 ac-cbmr;recolha: lagenda, lykeion;https://www.ualg.pt/;sem nada agora;"agora: lagenda 0, lykeion 0; visto de 2026-11-08 a 2026-11-11";2026-11-11;comum:comum/organizadores.json
 ac-cbp-bi;recolha: lykeion;https://cbpbi.ipcb.pt/;ativo;"agora: lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-ccb;recolha: lagenda, lykeion;https://www.ccb.pt/;ativo;"agora: lagenda 22, lykeion 23; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-ccb;recolha: lagenda, lykeion;https://www.ccb.pt/;ativo;"agora: lagenda 22, lykeion 25; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-cccm;recolha: lykeion;https://www.cccm.gov.pt/;ativo;"agora: lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ccmar;recolha: lykeion;https://ccmar.ualg.pt/;ativo;"agora: lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ccvf;recolha: lagenda, lykeion;https://www.ccvf.pt/;ativo;"agora: lagenda 4, lykeion 8; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -65,10 +65,10 @@ ac-centro-ciencia-viva-da-floresta;recolha: lykeion;https://www.ccvfloresta.com/
 ac-centro-ciencia-viva-de-alviela;recolha: lykeion;https://alviela.cienciaviva.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
 ac-centro-ciencia-viva-de-alviela;recolha: lykeion;https://alviela.cienciaviva.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
 ac-centro-ciencia-viva-de-braganca;recolha: lykeion;https://braganca.cienciaviva.pt/;ativo;"agora: lykeion 8; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-centro-ciencia-viva-de-constancia-parque-de-astronomia;recolha: contratos, lykeion;https://constancia.cienciaviva.pt/;ativo;"agora: contratos 1, lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-centro-ciencia-viva-de-constancia-parque-de-astronomia;recolha: lykeion;https://constancia.cienciaviva.pt/;ativo;"agora: lykeion 11; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-centro-ciencia-viva-de-constancia-parque-de-astronomia;recolha: contratos, lykeion;https://constancia.cienciaviva.pt/;ativo;"agora: contratos 1, lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-centro-ciencia-viva-de-constancia-parque-de-astronomia;recolha: lykeion;https://constancia.cienciaviva.pt/;ativo;"agora: lykeion 10; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-centro-ciencia-viva-de-estremoz;recolha: contratos;;ativo;"agora: contratos 7; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-centro-ciencia-viva-de-lagos;recolha: lykeion;https://lagos.cienciaviva.pt/;ativo;"agora: lykeion 15; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-centro-ciencia-viva-de-lagos;recolha: lykeion;https://lagos.cienciaviva.pt/;ativo;"agora: lykeion 9; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-centro-ciencia-viva-de-tavira;recolha: lykeion;https://tavira.cienciaviva.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-11";2026-11-11;comum:comum/organizadores.json
 ac-centro-ciencia-viva-do-algarve;recolha: lykeion;https://www.ccvalg.pt/;ativo;"agora: lykeion 8; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-centro-ciencia-viva-do-algarve;recolha: lykeion;https://reservas.ccvalg.pt/;ativo;"agora: lykeion 1; visto de 2026-11-11 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -127,11 +127,11 @@ ac-cideeff;recolha: lykeion;https://www.cideeff.pt/;ativo;"agora: lykeion 2; vis
 ac-cieba;recolha: lykeion;https://cieba.belasartes.ulisboa.pt/;ativo;"agora: lykeion 4; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-cieg;recolha: lykeion;https://cieg.iscsp.ulisboa.pt/;ativo;"agora: lykeion 4; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ciejd;recolha: lagenda, lykeion;https://eurocid.mne.gov.pt/;ativo;"agora: lagenda 2, lykeion 70; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-ciencia-viva;recolha: lagenda, lykeion;https://lousal.cienciaviva.pt/;sem nada agora;"agora: lagenda 0, lykeion 0; visto de 2026-11-07 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
+ac-ciencia-viva;recolha: lagenda, lykeion;https://lousal.cienciaviva.pt/;ativo;"agora: lagenda 1, lykeion 0; visto de 2026-11-07 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ciencia-viva;recolha: lykeion;https://www.cienciaviva.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-11";2026-11-11;comum:comum/organizadores.json
 ac-cienf;recolha: lykeion;https://www.ese.uminho.pt/;ativo;"agora: lykeion 4; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-cies;recolha: lagenda, lykeion;https://cies.iscte.pt/;sem nada agora;"agora: lagenda 0, lykeion 0; visto de 2026-11-06 a 2026-11-11";2026-11-11;comum:comum/organizadores.json
-ac-ciicesi;recolha: lykeion;https://www.estg.ipp.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
+ac-ciicesi;recolha: lykeion;https://www.estg.ipp.pt/;ativo;"agora: lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ciicesi-2;recolha: lykeion;https://ciicesi.estg.ipp.pt/;ativo;"agora: lykeion 24; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ciie;recolha: lykeion;https://ciie.fpce.up.pt/;ativo;"agora: lykeion 10; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ciimar;recolha: lykeion;https://www.ciimar.up.pt/;ativo;"agora: lykeion 26; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -166,12 +166,12 @@ ac-departamento-ambiente-e-recursos-naturais;recolha: lykeion;https://esa.unipb.
 ac-departamento-de-academico;recolha: lagenda, lykeion;https://www.ulisboa.pt/;ativo;"agora: lagenda 1, lykeion 0; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-departamento-de-antropologia;recolha: lagenda, lykeion;https://www.fcsh.unl.pt/;ativo;"agora: lagenda 0, lykeion 2; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-departamento-de-apoio-ao-museu-e-ao-iict;recolha: lagenda, lykeion;https://www.ulisboa.pt/;sem nada agora;"agora: lagenda 0, lykeion 0; visto de 2026-11-09 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
-ac-departamento-de-arquitetura;recolha: lagenda, lykeion;https://www.ubi.pt/;ativo;"agora: lagenda 6, lykeion 36; visto de 2026-11-15 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-departamento-de-arquitetura-e-multimedia-gallaecia;recolha: lykeion;https://www.upt.pt/;ativo;"agora: lykeion 30; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-departamento-de-arquitetura;recolha: lagenda, lykeion;https://www.ubi.pt/;sem nada agora;"agora: lagenda 0, lykeion 0; visto de 2026-11-15 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-departamento-de-arquitetura-e-multimedia-gallaecia;recolha: lykeion;https://www.upt.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-departamento-de-arquitetura-e-urbanismo;recolha: lykeion;https://arquitetura.ulusofona.pt/;ativo;"agora: lykeion 6; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-departamento-de-bioengenharia-dbe;recolha: lykeion;https://dbe.tecnico.ulisboa.pt/;ativo;"agora: lykeion 2; visto de 2026-11-11 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-departamento-de-ciencia-dos-materiais-da-nova-fct;recolha: lykeion;https://www.dcm.fct.unl.pt/;ativo;"agora: lykeion 6; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-departamento-de-ciencia-e-tecnologia;recolha: lykeion;https://www.upt.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-09 a 2026-11-13";2026-11-13;comum:comum/organizadores.json
+ac-departamento-de-ciencia-e-tecnologia;recolha: lykeion;https://www.upt.pt/;ativo;"agora: lykeion 30; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-departamento-de-ciencias-da-comunicacao-e-tecnologias-da-inf;recolha: lykeion;https://www.umaia.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-09 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
 ac-departamento-de-ciencias-sociais-aplicadas-da-nova-fct;recolha: lykeion;https://www.dcsa.fct.unl.pt/;ativo;"agora: lykeion 6; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-departamento-de-cinema-e-artes-dos-media;recolha: lagenda;https://cinemaeartes.ulusofona.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-08 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
@@ -216,16 +216,16 @@ ac-esecs-cvp;recolha: lykeion;https://www.esscvp.eu/;ativo;"agora: lykeion 2; vi
 ac-esel;recolha: lykeion;https://esel.pt/;ativo;"agora: lykeion 8; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-esel;recolha: lykeion;https://enfermagem.ulisboa.pt/;ativo;"agora: lykeion 8; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-eselx;recolha: lykeion;https://www.eselx.upl.pt/;ativo;"agora: lykeion 8; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-esenfc;recolha: lykeion;https://www.uc.pt/;ativo;"agora: lykeion 6; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-esepf;recolha: lykeion;https://esepf.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
-ac-esepf;recolha: lykeion;http://www.esepf.pt/;ativo;"agora: lykeion 40; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-esenfc;recolha: lykeion;https://www.uc.pt/;ativo;"agora: lykeion 74; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-esepf;recolha: lykeion;https://esepf.pt/;ativo;"agora: lykeion 20; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-esepf;recolha: lykeion;http://www.esepf.pt/;ativo;"agora: lykeion 20; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-esmad;recolha: lykeion;https://www.esmad.ipp.pt/;ativo;"agora: lykeion 2; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-esmae;recolha: lagenda, lykeion;https://www.esmae.ipp.pt/;ativo;"agora: lagenda 2, lykeion 1; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-esml;recolha: lagenda, lykeion;https://www.esml.upl.pt/;ativo;"agora: lagenda 4, lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-essalta;recolha: lykeion;https://essatla.pt/;ativo;"agora: lykeion 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-estc;recolha: lykeion;https://www.estc.upl.pt/;ativo;"agora: lykeion 6; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-estesl;recolha: lykeion;https://www.essl.upl.pt/;ativo;"agora: lykeion 28; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-estg-p-porto;recolha: lykeion;https://www.estg.ipp.pt/;ativo;"agora: lykeion 2; visto de 2026-11-07 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-estg-p-porto;recolha: lykeion;https://www.estg.ipp.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-07 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-estsc;recolha: lykeion;https://www.estesc.ipc.pt/;ativo;"agora: lykeion 6; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-expolab-centro-ciencia-viva;recolha: lykeion;https://www.expolab.pt/;ativo;"agora: lykeion 4; visto de 2026-11-13 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-fabrica-centro-ciencia-viva-de-aveiro;recolha: lykeion;;ativo;"agora: lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -280,7 +280,7 @@ ac-icbas;recolha: lykeion;https://www.up.pt/;ativo;"agora: lykeion 1; visto de 2
 ac-icbas;recolha: lykeion;https://www.up.pt/;ativo;"agora: lykeion 14; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-icbas;recolha: lykeion;https://sigarra.up.pt/;ativo;"agora: lykeion 11; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-icnova;recolha: lagenda, lykeion;https://www.icnova.fcsh.unl.pt/;ativo;"agora: lagenda 2, lykeion 8; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-ics-ulisboa;recolha: lykeion;https://www.ics.ulisboa.pt/;ativo;"agora: lykeion 9; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-ics-ulisboa;recolha: lykeion;https://www.ics.ulisboa.pt/;ativo;"agora: lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-idegui;recolha: lykeion;https://www.idegui.org/;ativo;"agora: lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ie-ulisboa;recolha: lykeion;https://www.ie.ulisboa.pt/;ativo;"agora: lykeion 42; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ieac-go;recolha: lykeion;https://ieacgo.pt/;ativo;"agora: lykeion 6; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -295,7 +295,7 @@ ac-ihmt;recolha: lykeion;https://www.ihmt.unl.pt/;sem nada agora;"agora: lykeion
 ac-ihrh;recolha: lagenda, lykeion;https://www.up.pt/;ativo;"agora: lagenda 2, lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ilcml;recolha: lykeion;https://ilcml.com/;ativo;"agora: lykeion 2; visto de 2026-11-11 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-imt;recolha: lykeion;https://www.imt-ip.pt/;ativo;"agora: lykeion 14; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-ina;recolha: lykeion;https://www.ina.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
+ac-ina;recolha: lykeion;https://www.ina.pt/;ativo;"agora: lykeion 12; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-incd;recolha: lykeion;https://www.incd.pt/;ativo;"agora: lykeion 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ine;recolha: lagenda;https://webinq.ine.pt/;ativo;"agora: lagenda 8; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-inegi;recolha: lykeion;https://www.inegi.pt/;ativo;"agora: lykeion 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -315,19 +315,20 @@ ac-instituto-de-investigacao-em-design-media-e-cultura;recolha: lykeion;https://
 ac-instituto-dom-luiz;recolha: lykeion;https://idl.ciencias.ulisboa.pt/;ativo;"agora: lykeion 3; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-instituto-pedro-nunes;recolha: lykeion;https://www.eventbrite.pt/;ativo;"agora: lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ipb;recolha: lagenda, lykeion;https://essa.unipb.pt/;ativo;"agora: lagenda 0, lykeion 7; visto de 2026-11-07 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-ipb;recolha: lykeion;https://esa.unipb.pt/;ativo;"agora: lykeion 6; visto de 2026-11-07 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-ipb;recolha: lykeion;https://esa.unipb.pt/;ativo;"agora: lykeion 7; visto de 2026-11-07 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ipb;recolha: lykeion;https://estig.unipb.pt/;ativo;"agora: lykeion 10; visto de 2026-11-07 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-ipb;recolha: lykeion;https://unipb.pt/;ativo;"agora: lykeion 23; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-ipb;recolha: lykeion;https://unipb.pt/;ativo;"agora: lykeion 24; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ipbeja;recolha: lagenda, lykeion;https://www.cienciaviva.pt/;ativo;"agora: lagenda 1, lykeion 34; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ipc;recolha: lagenda, lykeion;https://www.ipc.pt/;ativo;"agora: lagenda 1, lykeion 11; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ipc;recolha: lykeion;https://www.ipc.pt/;ativo;"agora: lykeion 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ipca;recolha: lagenda, lykeion;https://www.instagram.com/p/DfmTD5LiEU3/?img_index=1;ativo;"agora: lagenda 1, lykeion 1; visto de 2026-11-13 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ipca;recolha: lykeion;https://2ai.ipca.pt/;ativo;"agora: lykeion 1; visto de 2026-11-13 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-ipca;recolha: lykeion;https://ipca.pt/;ativo;"agora: lykeion 2; visto de 2026-11-13 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-ipca;recolha: lykeion;https://esd.ipca.pt/;ativo;"agora: lykeion 7; visto de 2026-11-15 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-ipca;recolha: lykeion;https://ipca.pt/;ativo;"agora: lykeion 9; visto de 2026-11-13 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ipdj;recolha: lykeion;https://ipdj.gov.pt/;ativo;"agora: lykeion 12; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-ipg;recolha: lykeion;https://politecnicoguarda.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-07 a 2026-11-13";2026-11-13;comum:comum/organizadores.json
+ac-ipg;recolha: lykeion;https://politecnicoguarda.pt/;ativo;"agora: lykeion 4; visto de 2026-11-07 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ipg;recolha: lykeion;https://politecnicoguarda.pt/;ativo;"agora: lykeion 3; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-ipg;recolha: lykeion;https://politecnicoguarda.pt/;ativo;"agora: lykeion 11; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-ipg;recolha: lykeion;https://politecnicoguarda.pt/;ativo;"agora: lykeion 7; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ipg;recolha: lykeion;https://politecnicoguarda.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
 ac-ipl;recolha: contratos, lagenda, lykeion;https://www.upl.pt/;ativo;"agora: contratos 1, lagenda 0, lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ipl;recolha: lykeion;https://www.ipl.pt/;ativo;"agora: lykeion 1; visto de 2026-11-14 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -363,7 +364,7 @@ ac-isce;recolha: lykeion;https://www.isce.pt/;sem nada agora;"agora: lykeion 0; 
 ac-isce;recolha: lykeion;https://www.isce.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-13";2026-11-13;comum:comum/organizadores.json
 ac-isce;recolha: lykeion;https://www.isce.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-13";2026-11-13;comum:comum/organizadores.json
 ac-iscsp;recolha: lagenda, lykeion;https://www.iscsp.ulisboa.pt/;ativo;"agora: lagenda 1, lykeion 30; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-iscte;recolha: contratos, lagenda, lykeion;https://www.iscte-iul.pt/;ativo;"agora: contratos 1, lagenda 1, lykeion 31; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-iscte;recolha: contratos, lagenda, lykeion;https://www.iscte-iul.pt/;ativo;"agora: contratos 1, lagenda 1, lykeion 33; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-isec-lisboa;recolha: lagenda, lykeion;https://www.iseclisboa.pt/;ativo;"agora: lagenda 1, lykeion 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-isec-lisboa;recolha: lykeion;https://www.iseclisboa.pt/;ativo;"agora: lykeion 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-iseg;recolha: lagenda, lykeion;https://tecnico.ulisboa.pt/;ativo;"agora: lagenda 1, lykeion 5; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -381,7 +382,7 @@ ac-ist;recolha: lykeion;https://bist.tecnico.ulisboa.pt/;ativo;"agora: lykeion 3
 ac-isvouga;recolha: lykeion;https://www.eventbrite.pt/;ativo;"agora: lykeion 7; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-it;recolha: lykeion;https://www.it.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-09 a 2026-11-11";2026-11-11;comum:comum/organizadores.json
 ac-itecons;recolha: lykeion;https://www.itecons.uc.pt/;ativo;"agora: lykeion 6; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-itqb;recolha: lykeion;https://www.itqb.unl.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
+ac-itqb;recolha: lagenda, lykeion;https://www.itqb.unl.pt/;ativo;"agora: lagenda 1, lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-jardim-botanico-tropical;recolha: lykeion;https://museus.ulisboa.pt/;ativo;"agora: lykeion 4; visto de 2026-11-11 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-kipt;recolha: lykeion;https://kipt.pt/;ativo;"agora: lykeion 4; visto de 2026-11-11 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-lab2pt;recolha: lykeion;https://lab2pt.net/;ativo;"agora: lykeion 12; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -409,8 +410,8 @@ ac-lusiada-porto;recolha: lykeion;https://www.lusiada.pt/;ativo;"agora: lykeion 
 ac-mace;recolha: lykeion;https://col-antoniocachola.com/;ativo;"agora: lykeion 6; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-magic-research-center;recolha: lykeion;https://magic.novaims.unl.pt/;ativo;"agora: lykeion 4; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-metrics;recolha: lagenda, lykeion;https://www.fct.unl.pt/;ativo;"agora: lagenda 4, lykeion 58; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-mina-de-ciencia-centro-ciencia-viva-do-lousal;recolha: lykeion;https://lousal.cienciaviva.pt/;ativo;"agora: lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-mina-de-ciencia-centro-ciencia-viva-do-lousal;recolha: lykeion;;ativo;"agora: lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-mina-de-ciencia-centro-ciencia-viva-do-lousal;recolha: lykeion;https://lousal.cienciaviva.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-mina-de-ciencia-centro-ciencia-viva-do-lousal;recolha: lykeion;;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-mmf;recolha: lykeion;https://mmf.funchal.pt/;ativo;"agora: lykeion 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-mnhnc;recolha: lagenda, lykeion;https://www.museus.ulisboa.pt/;ativo;"agora: lagenda 3, lykeion 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-molecular-structural-and-cellular-microbiology;recolha: lykeion;https://www.itqb.unl.pt/;ativo;"agora: lykeion 8; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -438,7 +439,7 @@ ac-nova-sbe;recolha: lykeion;https://www.eventbrite.com/;ativo;"agora: lykeion 1
 ac-nova-sbe;recolha: lykeion;https://www.novasbe.unl.pt/;ativo;"agora: lykeion 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-nova-sbe;recolha: lykeion;https://www.novasbe.unl.pt/;ativo;"agora: lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-novamath-center-for-mathematics-and-applications;recolha: lykeion;https://novamath.fct.unl.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
-ac-observatorio-da-emigracao;recolha: lykeion;https://observatorioemigracao.pt/;ativo;"agora: lykeion 38; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-observatorio-da-emigracao;recolha: lykeion;https://observatorioemigracao.pt/;ativo;"agora: lykeion 36; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-observatorio-da-formacao-e-da-educacao-inclusiva-ofei;recolha: lykeion;https://ofei.esepf.pt/;ativo;"agora: lykeion 8; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-observatorio-masculinidades-pt;recolha: lykeion;https://masculinidades.pt/;ativo;"agora: lykeion 2; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-oe;recolha: lykeion;https://www.ordemenfermeiros.pt/;ativo;"agora: lykeion 7; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -448,7 +449,7 @@ ac-ordem-dos-economistas;recolha: lykeion;https://www.ordemeconomistas.pt/;ativo
 ac-ordem-dos-engenheiros;recolha: lagenda, lykeion;https://www.ordemdosengenheiros.pt/;ativo;"agora: lagenda 1, lykeion 16; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ordem-dos-farmaceuticos;recolha: lagenda, lykeion;https://www.ordemfarmaceuticos.pt/;ativo;"agora: lagenda 1, lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ordem-dos-medicos;recolha: lykeion;https://ordemdosmedicos.pt/;ativo;"agora: lykeion 4; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-ordem-dos-medicos-seccao-regional-do-sul;recolha: lykeion;https://www.omsul.pt/;ativo;"agora: lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-ordem-dos-medicos-seccao-regional-do-sul;recolha: lykeion;https://www.omsul.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ordem-dos-nutricionistas;recolha: lykeion;https://www.ordemdosnutricionistas.pt/;ativo;"agora: lykeion 6; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-p-porto-ined;recolha: lykeion;https://ined.ese.ipp.pt/;ativo;"agora: lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-pavilhao-do-conhecimento-centro-ciencia-viva;recolha: lykeion;https://www.cienciaviva.pt/;ativo;"agora: lykeion 9; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -500,21 +501,21 @@ ac-spp;recolha: lykeion;https://sociedadeportuguesapsicodrama.com/;ativo;"agora:
 ac-sppsm;recolha: lykeion;https://www.sppsm.org/;ativo;"agora: lykeion 6; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-spq;recolha: lykeion;https://www.spq.pt/;ativo;"agora: lykeion 6; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-spsp;recolha: lykeion;https://spsp.pt/;ativo;"agora: lykeion 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-tagv;recolha: lagenda, lykeion;https://tagv.pt/;ativo;"agora: lagenda 9, lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-tagv;recolha: lagenda, lykeion;https://tagv.pt/;ativo;"agora: lagenda 10, lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-tecminho;recolha: lykeion;https://www.tecminho.uminho.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-06 a 2026-11-11";2026-11-11;comum:comum/organizadores.json
 ac-ua;recolha: contratos, lagenda, lykeion;https://events.timely.fun/;ativo;"agora: contratos 2, lagenda 8, lykeion 35; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ua;recolha: lagenda, lykeion;https://events.timely.fun/;ativo;"agora: lagenda 1, lykeion 1; visto de 2026-11-14 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-uab;recolha: lykeion;https://portal.uab.pt/;ativo;"agora: lykeion 19; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-uac;recolha: lykeion;https://uac.pt/;ativo;"agora: lykeion 14; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-ualg;recolha: contratos, lagenda, lykeion;https://www.ualg.pt/;ativo;"agora: contratos 2, lagenda 0, lykeion 16; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-ualg;recolha: contratos, lagenda, lykeion;https://www.ualg.pt/;ativo;"agora: contratos 2, lagenda 0, lykeion 22; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ualg;recolha: lagenda, lykeion;https://fchs.ualg.pt/;sem nada agora;"agora: lagenda 0, lykeion 0; visto de 2026-11-08 a 2026-11-11";2026-11-11;comum:comum/organizadores.json
 ac-ualg;recolha: lykeion;https://esght.ualg.pt/;ativo;"agora: lykeion 1; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ualg;recolha: lykeion;https://www.ualg.pt/;ativo;"agora: lykeion 6; visto de 2026-11-14 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-ualg;recolha: lykeion;https://fct.ualg.pt/;ativo;"agora: lykeion 3; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-ualg;recolha: lykeion;https://fct.ualg.pt/;ativo;"agora: lykeion 9; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ualg;recolha: lykeion;https://ise.ualg.pt/;ativo;"agora: lykeion 1; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ubi;recolha: contratos, lagenda, lykeion;https://www.ubi.pt/;ativo;"agora: contratos 1, lagenda 0, lykeion 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ubi;recolha: lagenda, lykeion;https://www.ubi.pt/;sem nada agora;"agora: lagenda 0, lykeion 0; visto de 2026-11-11 a 2026-11-11";2026-11-11;comum:comum/organizadores.json
-ac-ubi-c-mast;recolha: lagenda, lykeion;https://www.ubi.pt/;ativo;"agora: lagenda 0, lykeion 22; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-ubi-c-mast;recolha: lagenda, lykeion;https://www.ubi.pt/;ativo;"agora: lagenda 6, lykeion 58; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-uc;recolha: contratos, lykeion;https://www.uc.pt/;ativo;"agora: contratos 2, lykeion 16; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-uc;recolha: lagenda, lykeion;http://www.uc.pt/;ativo;"agora: lagenda 0, lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-uc;recolha: lykeion;https://www.uc.pt/;ativo;"agora: lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -532,7 +533,7 @@ ac-uc-exploratorio-centro-ciencia-viva-da-universidade-de-coimb;recolha: lagenda
 ac-uc-exploratorio-centro-ciencia-viva-da-universidade-de-coimb;recolha: lagenda, lykeion;https://www.exploratorio.pt/;ativo;"agora: lagenda 0, lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ucceis;recolha: lykeion;https://www.uc.pt/;ativo;"agora: lykeion 16; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ucibio-2;recolha: lykeion;https://ucibio.iucs.cespu.pt/;ativo;"agora: lykeion 22; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-ucp;recolha: contratos, lagenda, lykeion;https://www.ucp.pt/;ativo;"agora: contratos 4, lagenda 0, lykeion 26; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-ucp;recolha: contratos, lagenda, lykeion;https://www.ucp.pt/;ativo;"agora: contratos 4, lagenda 0, lykeion 16; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ucp;recolha: lykeion;https://fcse.porto.ucp.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-08 a 2026-11-11";2026-11-11;comum:comum/organizadores.json
 ac-ucp;recolha: lykeion;https://esb.ucp.pt/;ativo;"agora: lykeion 2; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ucp;recolha: lykeion;https://fd.porto.ucp.pt/;ativo;"agora: lykeion 1; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -542,7 +543,7 @@ ac-ucp;recolha: lykeion;https://fm.ucp.pt/;ativo;"agora: lykeion 1; visto de 202
 ac-ucp;recolha: lykeion;https://fcse.lisboa.ucp.pt/;ativo;"agora: lykeion 5; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ucp;recolha: lykeion;https://iep.lisboa.ucp.pt/;ativo;"agora: lykeion 2; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ucp-cbqf;recolha: lykeion;https://cbqf.esb.ucp.pt/;ativo;"agora: lykeion 2; visto de 2026-11-14 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-ac-ucp-cehr;recolha: lagenda, lykeion;https://cehr.ucp.pt/;ativo;"agora: lagenda 0, lykeion 7; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-ucp-cehr;recolha: lagenda, lykeion;https://cehr.ucp.pt/;ativo;"agora: lagenda 0, lykeion 9; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ucp-ceid;recolha: lagenda, lykeion;https://ceid.fd.ucp.pt/;ativo;"agora: lagenda 0, lykeion 12; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ucp-ciis;recolha: lykeion;https://fcse.lisboa.ucp.pt/;ativo;"agora: lykeion 16; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-ucp-citer;recolha: lykeion;https://citer.ucp.pt/;ativo;"agora: lykeion 14; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -566,7 +567,7 @@ ac-uma;recolha: lykeion;https://www.uma.pt/;ativo;"agora: lykeion 23; visto de 2
 ac-uma-cie;recolha: lagenda, lykeion;https://cied.uminho.pt/;ativo;"agora: lagenda 3, lykeion 38; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-umaia;recolha: lagenda, lykeion;https://www.umaia.pt/;ativo;"agora: lagenda 1, lykeion 18; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-umaia;recolha: lykeion;https://www.umaia.pt/;sem nada agora;"agora: lykeion 0; visto de 2026-11-09 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
-ac-uminho;recolha: contratos, lagenda, lykeion;https://www.uminho.pt/;ativo;"agora: contratos 11, lagenda 1, lykeion 41; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+ac-uminho;recolha: contratos, lagenda, lykeion;https://www.uminho.pt/;ativo;"agora: contratos 11, lagenda 0, lykeion 37; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-uminho;recolha: lykeion;https://www.jusgov.uminho.pt/;ativo;"agora: lykeion 1; visto de 2026-11-13 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-uminho;recolha: lykeion;https://www.cmat.uminho.pt/;ativo;"agora: lykeion 1; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 ac-uminho;recolha: lykeion;https://www.ese.uminho.pt/;ativo;"agora: lykeion 12; visto de 2026-11-15 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -1224,7 +1225,7 @@ cm-moita;newsletter;https://www.cm-moita.pt/subscricao-de-newsletters;enviado;su
 cm-moita;plano de feiras;https://www.cm-moita.pt/uploads/document/file/569/Regulamento_da_Atividade_de_Com_rcio_a_Retalho_N_o_Sedent_ria.pdf;;;;asfeiras:camaras_planos_feiras.csv
 cm-moita;recolha: asfeiras;https://www.cm-moita.pt/;ativo;"agora: asfeiras 9; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 cm-moita;recolha: asfeiras, lagenda;https://www.cm-moita.pt/;ativo;"agora: asfeiras 2, lagenda 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-cm-moita;recolha: lagenda;https://www.cm-moita.pt/;ativo;"agora: lagenda 22; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+cm-moita;recolha: lagenda;https://www.cm-moita.pt/;ativo;"agora: lagenda 23; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 cm-moita;rss;https://www.cm-moita.pt/pages/conhecer%2Fagenda-de-eventos.rss;;;;asfeiras:recolha/inventario.csv
 cm-moncao;newsletter;https://www.cm-moncao.pt/pt/Default.aspx;inscrito_mao;inscrito à mão pelo Paulo (lotes de 1 nov);2026-11-01;asfeiras:recolha/newsletters.csv
 cm-moncao;recolha;https://www.cm-moncao.pt/pt/Default.aspx;sem agenda;(0 eventos);;asfeiras:recolha/fontes_mestra.csv
@@ -1312,7 +1313,7 @@ cm-odemira;recolha: lagenda, lykeion;https://www.cm-odemira.pt/;ativo;"agora: la
 cm-odemira;rss;https://www.cm-odemira.pt/pages/municipio%2Fcomunicacao-e-informacao%2Fagenda-municipal.rss;;;;asfeiras:recolha/inventario.csv
 cm-odivelas;agenda;https://www.cm-odivelas.pt/descubra-odivelas/agenda-e-eventos;ok;;;asfeiras:recolha/inventario.csv
 cm-odivelas;newsletter;https://www.cm-odivelas.pt/subscricao-de-newsletter;inscrito_mao;inscrito à mão pelo Paulo (marcado no documento Newsletters das câmaras e juntas);2026-11-03;asfeiras:recolha/newsletters.csv
-cm-odivelas;recolha: asfeiras, lagenda, lykeion;https://www.cm-odivelas.pt/;ativo;"agora: asfeiras 7, lagenda 15, lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+cm-odivelas;recolha: asfeiras, lagenda, lykeion;https://www.cm-odivelas.pt/;ativo;"agora: asfeiras 7, lagenda 18, lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 cm-oeiras;plano de feiras;https://portal-qa.cm-oeiras.pt/web/guest/boletim-municipal?p_p_id=com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_65B9FmLmJSFg&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_65B9FmLmJSFg_delta=20&p_r_p_resetCur=false&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_65B9FmLmJSFg_cur=90;;;;asfeiras:camaras_planos_feiras.csv
 cm-oeiras;recolha;https://www.oeiras.pt/;erro;· HTTP 307 (0 eventos);;asfeiras:recolha/fontes_mestra.csv
 cm-oleiros;agenda;https://cm-oleiros.pt/eventos/;ok;;;asfeiras:recolha/inventario.csv
@@ -1416,7 +1417,7 @@ cm-pinhel;rss;https://www.cm-pinhel.pt/feed/;;;;asfeiras:recolha/inventario.csv
 cm-pombal;agenda;https://www.cm-pombal.pt/visitar/eventos;ok;;;asfeiras:recolha/inventario.csv
 cm-pombal;newsletter;https://www.cm-pombal.pt/newsletters-65;inscrito_mao;inscrito à mão pelo Paulo (marcado no documento Newsletters das câmaras e juntas);2026-11-03;asfeiras:recolha/newsletters.csv
 cm-pombal;recolha: asfeiras, lagenda;;ativo;"agora: asfeiras 2, lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-cm-pombal;recolha: lagenda, lykeion;https://www.cm-pombal.pt/;ativo;"agora: lagenda 9, lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+cm-pombal;recolha: lagenda, lykeion;https://www.cm-pombal.pt/;ativo;"agora: lagenda 11, lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 cm-pombal;rss;https://www.cm-pombal.pt/pages/visitar%2Feventos.rss;;;;asfeiras:recolha/inventario.csv
 cm-ponta-delgada;agenda;https://www.cm-pontadelgada.pt:443/municipio/agenda;ok;;;asfeiras:recolha/inventario.csv
 cm-ponta-delgada;newsletter;https://www.cm-pontadelgada.pt:443/subscricao-de-newsletter;erro;página não abriu;2026-11-03;asfeiras:recolha/newsletters.csv
@@ -1487,7 +1488,7 @@ cm-redondo;recolha: asfeiras, lagenda;https://www.cm-redondo.pt/;ativo;"agora: a
 cm-redondo;recolha: asfeiras, lagenda;;ativo;"agora: asfeiras 1, lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 cm-reguengos-de-monsaraz;agenda;https://www.cm-reguengos-monsaraz.pt/municipe/acontece/eventos/;ok;;;asfeiras:recolha/inventario.csv
 cm-reguengos-de-monsaraz;newsletter;https://www.cm-reguengos-monsaraz.pt/servicos/juventude/mailing-list-juventude/;sem_formulario;sem formulário de email na página (talvez numa janela ou noutra página);2026-11-03;asfeiras:recolha/newsletters.csv
-cm-reguengos-de-monsaraz;recolha: asfeiras, lagenda, lykeion;https://www.cm-reguengos-monsaraz.pt/;ativo;"agora: asfeiras 3, lagenda 3, lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+cm-reguengos-de-monsaraz;recolha: asfeiras, lagenda, lykeion;https://www.cm-reguengos-monsaraz.pt/;ativo;"agora: asfeiras 3, lagenda 4, lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 cm-reguengos-de-monsaraz;recolha: lagenda;https://artesempalco.com/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-08";2026-11-08;comum:comum/organizadores.json
 cm-resende;agenda;https://cm-resende.pt/eventos/;ok;;;asfeiras:recolha/inventario.csv
 cm-resende;newsletter;https://cm-resende.pt/boletim-municipal/;sem_formulario;sem formulário de email na página (talvez numa janela ou noutra página);2026-11-03;asfeiras:recolha/newsletters.csv
@@ -1550,7 +1551,7 @@ cm-santa-marta-de-penaguiao;recolha: asfeiras;;ativo;"agora: asfeiras 3; visto d
 cm-santa-marta-de-penaguiao;rss;https://www.cm-smpenaguiao.pt/agenda/feed/;;;;asfeiras:recolha/inventario.csv
 cm-santana;agenda;https://www.cm-santana.com/areas-de-atuacao/servicos-municipais/cultura/eventos;ok;;;asfeiras:recolha/inventario.csv
 cm-santarem;recolha;https://www.cm-santarem.pt/;erro;· URLError: <urlopen error timed out> (0 eventos);;asfeiras:recolha/fontes_mestra.csv
-cm-santarem;recolha: asfeiras, lagenda, lykeion;https://www.cm-santarem.pt/;ativo;"agora: asfeiras 10, lagenda 3, lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+cm-santarem;recolha: asfeiras, lagenda, lykeion;https://www.cm-santarem.pt/;ativo;"agora: asfeiras 10, lagenda 0, lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 cm-santarem;recolha: lagenda;;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 cm-santiago-do-cacem;agenda;https://www.cm-santiagocacem.pt/calendario/;ok;;;asfeiras:recolha/inventario.csv
 cm-santiago-do-cacem;ical;https://www.cm-santiagocacem.pt/?post_type=tribe_events&ical=1 | https://www.cm-santiagocacem.pt/calendario/?ical=1 | https://www.cm-santiagocacem.pt/calendario/lista/?ical=1;;;;asfeiras:recolha/inventario.csv
@@ -1767,7 +1768,7 @@ cm-vila-nova-de-cerveira;rss;https://www.cm-vncerveira.pt/?format=rss;;;;asfeira
 cm-vila-nova-de-famalicao;agenda;https://www.famalicao.pt/comunicacao/agenda;ok;;;asfeiras:recolha/inventario.csv
 cm-vila-nova-de-famalicao;newsletter;https://www.famalicao.pt/newsletters-65;inscrito_mao;inscrito à mão pelo Paulo (marcado no documento Newsletters das câmaras e juntas);2026-11-03;asfeiras:recolha/newsletters.csv
 cm-vila-nova-de-famalicao;recolha: asfeiras;;ativo;"agora: asfeiras 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-cm-vila-nova-de-famalicao;recolha: asfeiras, lagenda;https://www.famalicao.pt/;ativo;"agora: asfeiras 5, lagenda 12; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+cm-vila-nova-de-famalicao;recolha: asfeiras, lagenda;https://www.famalicao.pt/;ativo;"agora: asfeiras 5, lagenda 13; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 cm-vila-nova-de-famalicao;rss;https://www.famalicao.pt/pages/comunicacao%2Fagenda.rss;;;;asfeiras:recolha/inventario.csv
 cm-vila-nova-de-foz-coa;agenda;https://www.cm-fozcoa.pt/index.php/agenda/45-desporto/1144-escola-de-natacao;ok;;;asfeiras:recolha/inventario.csv
 cm-vila-nova-de-foz-coa;newsletter;https://www.cm-fozcoa.pt/index.php/subscrever-newsletter;sem_formulario;sem formulário de email na página (talvez numa janela ou noutra página);2026-11-03;asfeiras:recolha/newsletters.csv
@@ -7138,6 +7139,7 @@ org-audiovisuais-mediaponto-unipessoal-lda;recolha: contratos;;ativo;"agora: con
 org-audiovisual-snow-view-unip-lda;recolha: contratos;;ativo;"agora: contratos 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 org-auditaccount-gabinete-empresarial-lda;recolha: contratos;;ativo;"agora: contratos 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 org-auditiv-audiovisuais-lda;recolha: contratos;;ativo;"agora: contratos 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+org-auditorio-de-espinho;recolha: lagenda;https://www.musica-esp.pt/;ativo;"agora: lagenda 17; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 org-audium-electroacustica-s-a;recolha: contratos;;ativo;"agora: contratos 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 org-audivi-vocem-associacao-cultural;recolha: contratos;;ativo;"agora: contratos 10; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 org-audline-lda;recolha: contratos;;ativo;"agora: contratos 8; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -9584,7 +9586,7 @@ org-forserra;recolha: asfeiras;;ativo;"agora: asfeiras 1; visto de 2026-11-06 a 
 org-fortaleza-de-peniche;recolha: lagenda;https://www.cm-peniche.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
 org-forum-ambiente-e-cidadania;recolha: contratos;;ativo;"agora: contratos 9; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 org-forum-boticas;recolha: contratos;;ativo;"agora: contratos 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-org-forum-cultural-jose-manuel-figueiredo;recolha: lagenda;https://www.cm-moita.pt/;ativo;"agora: lagenda 5; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+org-forum-cultural-jose-manuel-figueiredo;recolha: lagenda;https://www.cm-moita.pt/;ativo;"agora: lagenda 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 org-forum-danca-associacao-cultural;recolha: contratos;;ativo;"agora: contratos 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 org-forward-ii-consulting-lda;recolha: contratos;;ativo;"agora: contratos 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 org-foto-engenho-projectos-e-servicos-de-fotografia-lda;recolha: contratos;;ativo;"agora: contratos 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -11756,7 +11758,6 @@ org-mural-cromatico-unipessoal-lda;recolha: contratos;;ativo;"agora: contratos 2
 org-mural-da-historia;recolha: contratos;;ativo;"agora: contratos 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 org-mus-mus-cbr-associacao-cultural-museu-da-musica-de-coimbra;recolha: contratos;;ativo;"agora: contratos 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 org-musa-associacao-artistica-e-de-intervencao-social;recolha: contratos;;ativo;"agora: contratos 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-org-museu-a-estacao;recolha: lagenda;https://www.cm-palmela.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-09 a 2026-11-11";2026-11-11;comum:comum/organizadores.json
 org-museu-da-baleia-da-madeira;recolha: asfeiras;;ativo;"agora: asfeiras 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 org-museu-de-lourinha;recolha: lagenda;https://museulourinha.org/;ativo;"agora: lagenda 1; visto de 2026-11-13 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 org-museu-de-santa-maria-de-lamas;recolha: lagenda;https://museudelamas.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
@@ -15144,7 +15145,7 @@ sala-lugar-oliveira-do-hospital-museu-do-azeite;recolha: lagenda;https://museudo
 sala-lugar-peniche-museu-da-renda-de-bilros-de-peniche;recolha: lagenda;https://www.cm-peniche.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-13 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
 sala-lugar-peso-da-regua-museu-do-douro;recolha: lagenda, lykeion;https://www.museudodouro.pt/;ativo;"agora: lagenda 10, lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-lugar-ponte-de-lima-museu-do-brinquedo-portugues;recolha: lagenda;https://www.visitepontedelima.pt/;ativo;"agora: lagenda 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-lugar-santiago-do-cacem-museu-municipal-de-santiago-do-cacem;recolha: lagenda;https://www.cm-santiagocacem.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-lugar-santiago-do-cacem-museu-municipal-de-santiago-do-cacem;recolha: lagenda;https://www.cm-santiagocacem.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-lugar-santo-tirso-centro-interpretativo-do-monte-padrao;recolha: lagenda;https://www.cm-stirso.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
 sala-lugar-santo-tirso-museu-internacional-de-escultura-contemporanea;recolha: lagenda;https://miec.cm-stirso.pt/;ativo;"agora: lagenda 5; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-lugar-sao-joao-da-madeira-museu-da-chapelaria;recolha: lagenda;https://www.museudachapelaria.pt/;ativo;"agora: lagenda 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -15153,8 +15154,8 @@ sala-lugar-sesimbra-museu-maritimo-de-sesimbra;recolha: lagenda;https://www.visi
 sala-lugar-sintra-museu-do-ar;recolha: lagenda;https://www.museudoar.pt/;ativo;"agora: lagenda 1; visto de 2026-11-14 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-lugar-torres-novas-museu-municipal-carlos-reis;recolha: lagenda;https://museu.cm-torresnovas.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
 sala-lugar-torres-vedras-museu-do-ciclismo-joaquim-agostinho;recolha: lagenda;https://mcjoaquimagostinho.pt/;ativo;"agora: lagenda 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-lugar-valongo-museu-da-lousa;recolha: lagenda;https://www.cm-valongo.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-lugar-valongo-museu-municipal-de-valongo;recolha: lagenda;https://www.cm-valongo.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
+sala-lugar-valongo-museu-da-lousa;recolha: lagenda;https://www.cm-valongo.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-lugar-valongo-museu-municipal-de-valongo;recolha: lagenda;https://www.cm-valongo.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-lugar-vila-franca-de-xira-museu-do-neo-realismo;recolha: lagenda;https://www.museudoneorealismo.pt/;ativo;"agora: lagenda 5; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-lugar-vila-franca-de-xira-museu-municipal-de-vila-franca-de-xira;recolha: lagenda;https://www.museumunicipalvfxira.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
 sala-lugar-vila-nova-de-famalicao-museu-ferroviario-de-lousado;recolha: lagenda;https://www.fmnf.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
@@ -15197,7 +15198,7 @@ sala-pt-amarante-museu-de-arte-mderna-amadeo-de-souza-cardoso;recolha: lagenda;h
 sala-pt-angra-do-heroismo-museu-agricola-da-ilha-terceira;recolha: lagenda;https://www.exploreterceiraisland.com/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
 sala-pt-ansiao-casa-museu-de-fosseis-de-sico;recolha: lagenda;https://www.cm-ansiao.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-arouca-casa-das-pedras-parideiras;recolha: lagenda;https://aroucageopark.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-arraiolos-cortex-frontal-residencias-e-oficinas;recolha: lagenda;https://www.cortexfrontal.org/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-arraiolos-cortex-frontal-residencias-e-oficinas;recolha: lagenda;https://www.cortexfrontal.org/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-aveiro-teatro-aveirense;recolha: lagenda;https://www.teatroaveirense.pt/;ativo;"agora: lagenda 14; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-baiao-casa-das-bengalas;recolha: lagenda;https://cm-baiao.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-baiao-casa-de-tormes;recolha: lagenda;https://feq.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -15223,28 +15224,27 @@ sala-pt-cartaxo-biblioteca-municipal-marcelino-mesquita;recolha: asfeiras;https:
 sala-pt-cascais-cace-centro;recolha: lagenda;https://colecaodoestado.gov.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-09 a 2026-11-13";2026-11-13;comum:comum/organizadores.json
 sala-pt-cascais-casa-das-historias-paula-rego;recolha: lagenda;https://fundacaodomluis.pt/;ativo;"agora: lagenda 5; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-castelo-branco-biblioteca-municipal-antonio-salvado;recolha: lagenda;http://biblioteca.cm-castelobranco.pt/;ativo;"agora: lagenda 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-castro-marim-casa-de-odeleite;recolha: lagenda, lykeion;https://cm-castromarim.pt/;ativo;"agora: lagenda 2, lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-castro-marim-casa-do-sal;recolha: lagenda, lykeion;http://cm-castromarim.pt/;sem nada agora;"agora: lagenda 0, lykeion 0; visto de 2026-11-06 a 2026-11-08";2026-11-08;comum:comum/organizadores.json
+sala-pt-castro-marim-casa-de-odeleite;recolha: lagenda, lykeion;https://cm-castromarim.pt/;sem nada agora;"agora: lagenda 0, lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-castro-marim-casa-do-sal;recolha: lagenda, lykeion;http://cm-castromarim.pt/;ativo;"agora: lagenda 2, lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-celorico-da-beira-solar-do-queijo;recolha: lagenda;http://informatica.cm-celoricodabeira.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-coimbra-capc-sede;recolha: lagenda;https://capcoimbra.org/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-coimbra-casa-das-artes-bissaia-barreto-monumentais;recolha: lagenda;https://agenda.fbb.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-09 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
 sala-pt-coimbra-casa-museu-bissaya-barreto;recolha: lagenda, lykeion;https://agenda.fbb.pt/;ativo;"agora: lagenda 6, lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-coimbra-centro-de-arte-contemporanea-de-coimbra;recolha: lagenda;https://www.cm-coimbra.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
-sala-pt-coimbra-centro-de-artes-visuais;recolha: lagenda;https://cav-ef.net/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-13";2026-11-13;comum:comum/organizadores.json
-sala-pt-coimbra-centro-de-artes-visuais-encontros-de-fotografia;recolha: lagenda;https://cav-ef.net/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-coimbra-centro-de-artes-visuais;recolha: lagenda;https://cav-ef.net/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-coimbra-centro-de-artes-visuais-encontros-de-fotografia;recolha: lagenda;https://cav-ef.net/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-coimbra-convento-de-sao-francisco-centro-de-cultura-e-congressos;recolha: lagenda;https://www.coimbraconvento.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-08 a 2026-11-08";2026-11-08;comum:comum/organizadores.json
 sala-pt-coimbra-convento-sao-francisco;recolha: lagenda;https://coimbraconvento.pt:443/;ativo;"agora: lagenda 32; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-coimbra-estacao-elevatoria-de-coimbra-biblioteca-carlos-fiolhais;recolha: lagenda;https://www.aguasdecoimbra.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
 sala-pt-coimbra-museu-da-ciencia-e-historia-natural-da-universidade-de-coimbra;recolha: lagenda;https://www.museudaciencia.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-coimbra-oficina-municipal-do-teatro-omt;recolha: lagenda;https://oteatrao.com/;ativo;"agora: lagenda 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-espinho-auditorio-de-espinho;recolha: lagenda;https://www.musica-esp.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
 sala-pt-espinho-biblioteca-municipal-de-espinho;recolha: lagenda;https://bibliotecamunicipal.espinho.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
-sala-pt-espinho-centro-multimeios-de-espinho;recolha: lagenda;https://www.multimeios.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-espinho-centro-multimeios-de-espinho;recolha: lagenda;https://www.multimeios.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-esposende-centro-de-educacao-ambiental;recolha: lagenda;https://esposendeambiente.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-11";2026-11-11;comum:comum/organizadores.json
 sala-pt-esposende-centro-interpretativo-de-sao-lourenco;recolha: lagenda;https://www.visitesposende.com/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-estarreja-centro-de-interpretacao-ambiental-de-salreu;recolha: lagenda;https://www.bioria.com/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-estarreja-cine-teatro-de-estarreja;recolha: lagenda;https://www.cineteatroestarreja.com/;ativo;"agora: lagenda 15; visto de 2026-11-15 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-evora-armazem-8;recolha: lagenda;https://armazem-8.com/;ativo;"agora: lagenda 91; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-evora-armazem-8;recolha: lagenda;https://armazem-8.com/;ativo;"agora: lagenda 95; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-evora-biblioteca-publica-de-evora;recolha: lagenda;https://www.bpe.bnportugal.gov.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-08 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
 sala-pt-evora-centro-de-arte-e-cultura;recolha: lagenda, lykeion;https://www.fea.pt/;ativo;"agora: lagenda 5, lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-evora-sociedade-harmonia-eborense;recolha: contratos;;ativo;"agora: contratos 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -15278,15 +15278,15 @@ sala-pt-ilhavo-museu-vista-alegre;recolha: asfeiras;;ativo;"agora: asfeiras 1; v
 sala-pt-lagos-lac;recolha: lagenda;https://lac.org.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
 sala-pt-lagos-museu-ferroviario-de-lagos;recolha: lagenda;https://www.fmnf.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
 sala-pt-leiria-casa-museu-joao-soares;recolha: lagenda;https://fmsoaresbarroso.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
-sala-pt-leiria-museu-etnografico-do-freixial;recolha: lagenda;https://turismodocentro.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-09 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
+sala-pt-leiria-museu-etnografico-do-freixial;recolha: lagenda;https://turismodocentro.pt/;ativo;"agora: lagenda 1; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-leiria-teatro-jose-lucio-da-silva;recolha: lagenda;https://www.teatrojlsilva.pt/;ativo;"agora: lagenda 26; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-loule-cineteatro-louletano;recolha: lagenda;https://cineteatro.cm-loule.pt/;ativo;"agora: lagenda 19; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-loule-museu-municipal-de-arqueologia-de-loule;recolha: lagenda;https://museudeloule.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-macedo-de-cavaleiros-centro-cultural-de-macedo-de-cavaleiros;recolha: lagenda;https://www.centrocultural-macedodecavaleiros.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-07";2026-11-07;comum:comum/organizadores.json
 sala-pt-maia-forum-da-maia;recolha: lagenda, lykeion;https://culturaon.cm-maia.pt/;ativo;"agora: lagenda 43, lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-marinha-grande-casa-museu-afonso-lopes-vieira;recolha: lagenda;https://turismodocentro.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-09 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
-sala-pt-matosinhos-casa-da-arquitectura;recolha: lagenda;https://casadaarquitetura.pt/;ativo;"agora: lagenda 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-matosinhos-casa-da-arquitectura-centro-portugues-de-arquitectura;recolha: lagenda;https://casadaarquitetura.pt/;ativo;"agora: lagenda 1; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-marinha-grande-casa-museu-afonso-lopes-vieira;recolha: lagenda;https://turismodocentro.pt/;ativo;"agora: lagenda 1; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-matosinhos-casa-da-arquitectura;recolha: lagenda;https://casadaarquitetura.pt/;ativo;"agora: lagenda 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-matosinhos-casa-da-arquitectura-centro-portugues-de-arquitectura;recolha: lagenda;https://casadaarquitetura.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-matosinhos-casa-da-arquitetura;recolha: lagenda;https://www.casadaarquitetura.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-08 a 2026-11-08";2026-11-08;comum:comum/organizadores.json
 sala-pt-matosinhos-teatro-municipal-de-matosinhos-constantino-nery;recolha: lagenda;https://www.teatromunicipaldematosinhos.pt/;ativo;"agora: lagenda 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-mealhada-cineteatro-messias;recolha: lagenda;https://cineteatromessias.cm-mealhada.pt/;ativo;"agora: lagenda 9; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -15297,32 +15297,35 @@ sala-pt-mertola-forja-do-ferreiro;recolha: lagenda;https://www.museudemertola.pt
 sala-pt-mertola-nucleo-de-arte-islamica;recolha: lagenda;https://www.museudemertola.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-08 a 2026-11-08";2026-11-08;comum:comum/organizadores.json
 sala-pt-mertola-nucleo-museologico-de-sao-miguel-do-pinheiro;recolha: lagenda;https://www.museudemertola.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-09 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
 sala-pt-mertola-nucleo-museologico-do-mosteiro;recolha: lagenda;https://www.museudemertola.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-08 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
-sala-pt-mira-museu-de-mira;recolha: lagenda;https://www.cm-mira.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-mira-museu-de-mira;recolha: lagenda;https://www.cm-mira.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-mira-museu-do-territorio-da-gandara;recolha: lagenda;https://www.cm-mira.pt/;ativo;"agora: lagenda 1; visto de 2026-11-15 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-miranda-do-corvo-museu-vivo-de-artes-e-oficios-tradicionais;recolha: lagenda;https://www.adfp.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-11 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
 sala-pt-mogadouro-biblioteca-trindade-coelho;recolha: lagenda;https://www.mogadouro.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-moita-circulo-de-animacao-cultural-de-alhos-vedros-c-a-c-a-v;recolha: lagenda;https://cacav.org/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
 sala-pt-moncao-cine-teatro-joao-verde;recolha: lagenda;https://ctjv.moncao.pt/;ativo;"agora: lagenda 13; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-mourao-kunsthalle-lissabon;recolha: lagenda;https://www.kunsthalle-lissabon.org/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-mourao-museu-da-luz;recolha: lagenda;https://museudaluz.org.pt/;ativo;"agora: lagenda 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-nordeste-casa-joao-de-melo;recolha: lagenda;https://cmnordeste.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-nordeste-casa-joao-de-melo;recolha: lagenda;https://cmnordeste.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-nordeste-centro-ambiental-do-priolo;recolha: lagenda;https://www.centropriolo.com/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-nordeste-museu-etnografico-de-sao-pedro-de-nordestinho;recolha: lagenda;https://cmnordeste.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-07 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
 sala-pt-nordeste-museu-municipal-nestor-de-sousa;recolha: lagenda;https://cmnordeste.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-08 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
+sala-pt-nordeste-nucleo-museologico-da-achada;recolha: lagenda;https://cmnordeste.pt/;ativo;"agora: lagenda 2; visto de 2026-11-15 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-olhao-auditorio-municipal-de-olhao;recolha: lagenda;https://auditoriomunicipal.cm-olhao.pt/;ativo;"agora: lagenda 6; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-oliveira-de-azemeis-biblioteca-municipal-ferreira-de-castro;recolha: lagenda;https://www.bm-ferreiradecastro.com/;sem nada agora;"agora: lagenda 0; visto de 2026-11-07 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
 sala-pt-oliveira-de-azemeis-casa-museu-ferreira-de-castro;recolha: lagenda;https://www.cm-oaz.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-oliveira-de-azemeis-parque-tematico-molinologico-nucleo-museologico-do-moinho;recolha: lagenda;https://ptm.cm-oaz.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-09 a 2026-11-11";2026-11-11;comum:comum/organizadores.json
 sala-pt-oliveira-do-bairro-quartel-das-artes;recolha: lagenda;https://www.quarteldasartes.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-ourem-casa-de-francisco-e-jacinta-marto;recolha: lagenda;https://www.infatima.pt/;ativo;"agora: lagenda 10; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-ourem-casa-de-lucia;recolha: lagenda;https://www.fatima.pt/;ativo;"agora: lagenda 8; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-ourem-casa-museu-de-aljustrel;recolha: lagenda;https://turismodocentro.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-09 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
-sala-pt-ourem-exposicao-fatima-luz-e-paz;recolha: lagenda;https://www.fatima.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-ourem-casa-de-lucia;recolha: lagenda;https://www.fatima.pt/;ativo;"agora: lagenda 9; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-ourem-casa-museu-de-aljustrel;recolha: lagenda;https://turismodocentro.pt/;ativo;"agora: lagenda 1; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-ourem-exposicao-fatima-luz-e-paz;recolha: lagenda;https://www.fatima.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-ourem-teatro-municipal-de-ourem;recolha: lagenda;https://teatromunicipal.ourem.pt/;ativo;"agora: lagenda 15; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-ovar-museu-do-ar-polo-de-ovar;recolha: lagenda;https://www.museudoar.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-palmela-espaco-cidadao-de-palmela;recolha: lagenda;https://www.cm-palmela.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-palmela-espaco-cidadao-de-palmela;recolha: lagenda;https://www.cm-palmela.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-palmela-museu-a-estacao;recolha: lagenda;https://www.cm-palmela.pt/;ativo;"agora: lagenda 2; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-palmela-museu-da-musica-mecanica;recolha: lagenda;https://museudamusicamecanica.com/;ativo;"agora: lagenda 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-paredes-de-coura-casa-do-conhecimento;recolha: lagenda;https://www.paredesdecoura.pt/;ativo;"agora: lagenda 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-paredes-de-coura-centro-cultural-de-paredes-de-coura;recolha: lagenda;https://www.paredesdecoura.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
+sala-pt-paredes-de-coura-casa-do-conhecimento;recolha: lagenda;https://www.paredesdecoura.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-paredes-de-coura-centro-cultural-de-paredes-de-coura;recolha: lagenda;https://www.paredesdecoura.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-peniche-museu-nacional-resistencia-e-liberdade;recolha: lagenda;https://www.mnresistencialiberdade.gov.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-ponta-delgada-coliseu-micaelense;recolha: lagenda;https://coliseumicaelense.pt/;ativo;"agora: lagenda 7; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-ponta-delgada-museu-militar-dos-acores;recolha: lagenda;https://webapps.exercito.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -15331,7 +15334,7 @@ sala-pt-ponte-de-lima-teatro-diogo-bernardes;recolha: lagenda;https://www.cm-pon
 sala-pt-porto-banco-de-materiais;recolha: lagenda;https://museudoporto.pt/;ativo;"agora: lagenda 29; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-porto-batalha-centro-de-cinema;recolha: lagenda;https://www.batalhacentrodecinema.pt/;ativo;"agora: lagenda 9; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-porto-biblioteca-sonora;recolha: lagenda, lykeion;https://museudoporto.pt/;sem nada agora;"agora: lagenda 0, lykeion 0; visto de 2026-11-07 a 2026-11-13";2026-11-13;comum:comum/organizadores.json
-sala-pt-porto-casa-da-musica;recolha: lagenda;https://casadamusica.com/;ativo;"agora: lagenda 7; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-porto-casa-da-musica;recolha: lagenda;https://casadamusica.com/;ativo;"agora: lagenda 10; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-porto-casa-do-cinema-manoel-de-oliveira;recolha: lagenda, lykeion;https://www.serralves.pt/;ativo;"agora: lagenda 41, lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-porto-casa-museu-fernando-de-castro;recolha: lagenda;https://museusoaresdosreis.gov.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-porto-coliseu-porto-ageas;recolha: lagenda;https://www.coliseu.pt/;ativo;"agora: lagenda 56; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -15356,13 +15359,13 @@ sala-pt-porto-teatro-nacional-sao-joao;recolha: lagenda;https://www.tnsj.pt/;ati
 sala-pt-povoa-de-varzim-cine-teatro-garrett;recolha: lagenda;https://www.cm-pvarzim.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-07";2026-11-07;comum:comum/organizadores.json
 sala-pt-praia-da-vitoria-casa-museu-vitorino-nemesio;recolha: lagenda;https://www.exploreterceiraisland.com/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
 sala-pt-redondo-rialto-6;recolha: lagenda;https://rialto6.org/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-sabrosa-espaco-miguel-torga;recolha: lagenda;https://www.espacomigueltorga.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
+sala-pt-sabrosa-espaco-miguel-torga;recolha: lagenda;https://www.espacomigueltorga.pt/;ativo;"agora: lagenda 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-santa-cruz-casa-do-povo-da-camacha;recolha: contratos;;ativo;"agora: contratos 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-santarem-casa-do-brasil;recolha: lagenda, lykeion;https://www.cm-santarem.pt/;sem nada agora;"agora: lagenda 0, lykeion 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
+sala-pt-santarem-casa-do-brasil;recolha: lagenda, lykeion;https://www.cm-santarem.pt/;ativo;"agora: lagenda 6, lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-santarem-museu-diocesano-de-santarem;recolha: lagenda;http://www.museudiocesanodesantarem.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-santarem-museu-ferroviario-de-santarem;recolha: lagenda;https://www.fmnf.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
 sala-pt-santarem-teatro-sa-da-bandeira;recolha: lagenda;https://www.santaremcultura.pt/;ativo;"agora: lagenda 35; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-santiago-do-cacem-biblioteca-municipal-manuel-jose-do-tojal;recolha: lagenda;https://www.cm-santiagocacem.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
+sala-pt-santiago-do-cacem-biblioteca-municipal-manuel-jose-do-tojal;recolha: lagenda;https://www.cm-santiagocacem.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-santiago-do-cacem-museu-da-farinha;recolha: lagenda;https://www.cm-santiagocacem.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-09 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
 sala-pt-santiago-do-cacem-museu-do-trabalho-rural-de-abela;recolha: lagenda;https://www.cm-santiagocacem.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-08 a 2026-11-11";2026-11-11;comum:comum/organizadores.json
 sala-pt-sao-joao-da-madeira-biblioteca-municipal-de-sao-joao-da-madeira;recolha: lagenda;https://biblioteca.cm-sjm.pt/;ativo;"agora: lagenda 6; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -15371,7 +15374,7 @@ sala-pt-sao-pedro-do-sul-milagre-metaleiro-associacao-cultural;recolha: asfeiras
 sala-pt-seixal-moinho-de-corroios;recolha: lagenda;https://www.cm-seixal.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
 sala-pt-serpa-galeria-municipal-de-arte-contemporanea;recolha: lagenda;http://www.cm-serpa.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-sesimbra-capela-do-espirito-santo-dos-mareantes;recolha: lagenda, lykeion;https://www.sesimbra.pt/;sem nada agora;"agora: lagenda 0, lykeion 0; visto de 2026-11-06 a 2026-11-11";2026-11-11;comum:comum/organizadores.json
-sala-pt-sesimbra-cineteatro-municipal-joao-mota;recolha: lagenda, lykeion;https://www.sesimbra.pt/;ativo;"agora: lagenda 24, lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-sesimbra-cineteatro-municipal-joao-mota;recolha: lagenda, lykeion;https://www.sesimbra.pt/;ativo;"agora: lagenda 31, lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-setubal-forum-municipal-luisa-todi;recolha: lagenda;https://www.forumluisatodi.pt/;ativo;"agora: lagenda 12; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-setubal-galeria-municipal;recolha: lagenda;https://visitsetubal.com/;ativo;"agora: lagenda 10; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-setubal-museu-oceanografico;recolha: lagenda;https://visitsetubal.com/;sem nada agora;"agora: lagenda 0; visto de 2026-11-07 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
@@ -15380,7 +15383,7 @@ sala-pt-sintra-museu-da-agua-e-residuos;recolha: lagenda;https://www.smas-sintra
 sala-pt-sintra-quinta-da-regaleira;recolha: lagenda;http://www.regaleira.pt/;ativo;"agora: lagenda 5; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-tondela-museu-do-caramulo;recolha: asfeiras, lagenda, lykeion;https://museudocaramulo.pt/;ativo;"agora: asfeiras 1, lagenda 2, lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-tondela-novo-ciclo-acert;recolha: lagenda;https://acert.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
-sala-pt-torres-novas-museu-agricola-de-riachos;recolha: lagenda;https://turismodocentro.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-09 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
+sala-pt-torres-novas-museu-agricola-de-riachos;recolha: lagenda;https://turismodocentro.pt/;ativo;"agora: lagenda 1; visto de 2026-11-09 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-torres-vedras-centro-de-artes-e-criatividade;recolha: lagenda;https://cac-tvedras.pt/;ativo;"agora: lagenda 19; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-torres-vedras-teatro-cine-de-torres-vedras;recolha: lagenda;https://teatrocine-tvedras.pt/;ativo;"agora: lagenda 7; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-viana-do-castelo-nucleo-museologico-de-santa-luzia;recolha: lagenda;https://www.olharvianadocastelo.pt/;ativo;"agora: lagenda 3; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
@@ -15392,22 +15395,22 @@ sala-pt-vila-nova-da-barquinha-centro-de-interpretacao-templario-de-almourol;rec
 sala-pt-vila-nova-de-cerveira-bienal-de-cerveira;recolha: lagenda;https://www.bienaldecerveira.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-vila-nova-de-famalicao-biblioteca-cupertino-de-miranda;recolha: lagenda;https://www.cupertino.pt/;ativo;"agora: lagenda 5; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-vila-nova-de-famalicao-casa-das-artes-de-vila-nova-de-famalicao;recolha: lagenda;https://www.casadasartes.org/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-vila-nova-de-famalicao-casa-do-territorio;recolha: lagenda, lykeion;https://www.parquedadevesa.com/;ativo;"agora: lagenda 4, lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-vila-nova-de-famalicao-casa-do-territorio;recolha: lagenda, lykeion;https://www.parquedadevesa.com/;ativo;"agora: lagenda 3, lykeion 0; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-vila-nova-de-famalicao-fundacao-castro-alves;recolha: contratos;;ativo;"agora: contratos 5; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-vila-nova-de-gaia-casa-da-imagem;recolha: lagenda;https://casa.fmleao.pt/;ativo;"agora: lagenda 1; visto de 2026-11-11 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-vila-pouca-de-aguiar-museu-municipal-padre-jose-rafael-rodrigues;recolha: lagenda;https://cm-vpaguiar.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
+sala-pt-vila-pouca-de-aguiar-museu-municipal-padre-jose-rafael-rodrigues;recolha: lagenda;https://cm-vpaguiar.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-vila-real-arquivo-municipal-de-vila-real;recolha: lagenda;http://arquivo.cm-vilareal.pt/;ativo;"agora: lagenda 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-vila-real-ccd-vila-real;recolha: lagenda;https://www.ccd.cm-vilareal.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-vila-real-centro-cultural-lordelense;recolha: lagenda;https://cclordelense.blogspot.com/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-vila-real-centro-cultural-regional-de-vila-real;recolha: lagenda, lykeion;https://ccr-vilareal.pt/;ativo;"agora: lagenda 5, lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-vila-real-de-santo-antonio-arquivo-municipal;recolha: lagenda, lykeion;https://www.cm-vrsa.pt/;ativo;"agora: lagenda 8, lykeion 1; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-vila-real-museu-etnografico-de-vila-real;recolha: lagenda, lykeion;https://ccr-vilareal.pt/;sem nada agora;"agora: lagenda 0, lykeion 0; visto de 2026-11-06 a 2026-11-14";2026-11-14;comum:comum/organizadores.json
-sala-pt-vila-real-peripecia-teatro;recolha: lagenda;https://peripeciateatro.com/;ativo;"agora: lagenda 4; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-vila-real-peripecia-teatro;recolha: lagenda;https://peripeciateatro.com/;ativo;"agora: lagenda 5; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-vila-real-teatro-municipal-de-vila-real;recolha: lagenda;http://www.teatrodevilareal.com/;ativo;"agora: lagenda 22; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-vila-vicosa-museu-de-arqueologia;recolha: lagenda;https://www.fcbraganca.pt/;ativo;"agora: lagenda 2; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
-sala-pt-vila-vicosa-museu-de-caca;recolha: lagenda;https://www.fcbraganca.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-09";2026-11-09;comum:comum/organizadores.json
+sala-pt-vila-vicosa-museu-de-arqueologia;recolha: lagenda;https://www.fcbraganca.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-08 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-vila-vicosa-museu-de-caca;recolha: lagenda;https://www.fcbraganca.pt/;ativo;"agora: lagenda 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-pt-vila-vicosa-paco-ducal-de-vila-vicosa;recolha: lagenda;https://www.fcbraganca.pt/;sem nada agora;"agora: lagenda 0; visto de 2026-11-06 a 2026-11-06";2026-11-06;comum:comum/organizadores.json
-sala-pt-viseu-teatro-viriato;recolha: lagenda, lykeion;https://www.teatroviriato.com/;ativo;"agora: lagenda 253, lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
+sala-pt-viseu-teatro-viriato;recolha: lagenda, lykeion;https://www.teatroviriato.com/;ativo;"agora: lagenda 252, lykeion 2; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-sala-contratos-lisboa-teatro-da-cornucopia;recolha: contratos;;ativo;"agora: contratos 6; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-sala-contratos-matosinhos-teatro-art-imagem;recolha: contratos;;ativo;"agora: contratos 20; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json
 sala-sala-contratos-pombal-teatro-da-cidade-associacao-cultural;recolha: contratos;;ativo;"agora: contratos 17; visto de 2026-11-06 a 2026-11-15";2026-11-15;comum:comum/organizadores.json

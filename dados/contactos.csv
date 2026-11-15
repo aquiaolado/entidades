@@ -9255,7 +9255,6 @@ sala-lx-31-darmada;telefone;936 000 244;geral;;;2026-11-15;comum:comum/lugares.j
 sala-lx-a-padaria-do-povo;telefone;213 620 464;geral;;;2026-11-08;comum:comum/lugares.json
 sala-lx-academia-das-ciencias-de-lisboa;telefone;213 219 730;geral;;;2026-11-15;comum:comum/lugares.json
 sala-lx-academia-de-santo-amaro;telefone;213 636 637;geral;;;2026-11-15;comum:comum/lugares.json
-sala-lx-acervo-arte-contemporanea;telefone;213 974 325;geral;;;;comum:cultura/diretorio.json
 sala-lx-amora-estudio;telefone;920 282 910;geral;;;2026-11-08;comum:comum/lugares.json
 sala-lx-apaixonarte;telefone;213 904 333;geral;;;2026-11-15;comum:comum/lugares.json
 sala-lx-appleton-square;telefone;210 993 660;geral;;;;comum:cultura/diretorio.json
@@ -9264,8 +9263,6 @@ sala-lx-arquivo-municipal-de-lisboa;telefone;213 807 108;geral;;;2026-11-15;comu
 sala-lx-arquivo-municipal-de-lisboa-fotografico;telefone;218 171 330;geral;;;2026-11-15;comum:comum/lugares.json
 sala-lx-arquivo-municipal-de-lisboa-videoteca;telefone;218 170 433;geral;;;2026-11-15;comum:comum/lugares.json
 sala-lx-arquivo-nacional-da-torre-do-tombo;telefone;210 037 100;geral;;;2026-11-15;comum:comum/lugares.json
-sala-lx-arte-graca;telefone;965 858 009;geral;;;;comum:cultura/diretorio.json
-sala-lx-atelier-mestres-1-a;telefone;936969386;geral;;;;comum:cultura/diretorio.json
 sala-lx-atelier-museu-julio-pomar;telefone;215 880 793;geral;;;;comum:cultura/diretorio.json
 sala-lx-atmosfera-m;telefone;210 002 730;geral;;;2026-11-15;comum:comum/lugares.json
 sala-lx-auditorio-carlos-paredes;telefone;217 123 000;geral;;;;comum:cultura/diretorio.json
@@ -9357,7 +9354,6 @@ sala-lx-forum-grandella;telefone;211 912 258;geral;;;;comum:cultura/diretorio.js
 sala-lx-forum-lisboa;telefone;218 170 400;geral;;;2026-11-15;comum:comum/lugares.json
 sala-lx-fundacao-arpad-szenes-vieira-da-silva;telefone;213 841 490;geral;;;;comum:cultura/diretorio.json
 sala-lx-fundacao-calouste-gulbenkian;telefone;217 823 000;geral;;;;comum:cultura/diretorio.json
-sala-lx-fundacao-carmona-e-costa;telefone;217 930 350;geral;;;;comum:cultura/diretorio.json
 sala-lx-fundacao-champalimaud;telefone;210 480 200;geral;;;;comum:cultura/diretorio.json
 sala-lx-fundacao-cidade-de-lisboa;telefone;217 568 241;geral;;;;comum:cultura/diretorio.json
 sala-lx-fundacao-jose-saramago;telefone;218 802 040;geral;;;;comum:cultura/diretorio.json
@@ -9368,7 +9364,7 @@ sala-lx-galeria-antonio-prates;telefone;213 571 167;geral;;;;comum:cultura/diret
 sala-lx-galeria-arte-periferica-2;telefone;213 617 100;geral;;;;comum:cultura/diretorio.json
 sala-lx-galeria-boavista;telefone;213 476 335;geral;;;;comum:cultura/diretorio.json
 sala-lx-galeria-diferenca;telefone;213 832 193;geral;;;;comum:cultura/diretorio.json
-sala-lx-galeria-filomena-soares;telefone;218 624 122;geral;;;;comum:cultura/diretorio.json
+sala-lx-galeria-foco;telefone;213 425 383;geral;;;;comum:cultura/diretorio.json
 sala-lx-galeria-francisco-fino;telefone;215 842 211;geral;;;;comum:cultura/diretorio.json
 sala-lx-galeria-imago;telefone;910 691 277;geral;;;2026-11-14;comum:comum/lugares.json
 sala-lx-galeria-monumental;telefone;213 533 848;geral;;;;comum:cultura/diretorio.json
@@ -9456,7 +9452,7 @@ sala-lx-pavilhao-carlos-lopes;telefone;210 312 700;geral;;;2026-11-15;comum:comu
 sala-lx-pavilhao-do-conhecimento-ciencia-viva;telefone;218 917 100;geral;;;;comum:cultura/diretorio.json
 sala-lx-pavilhao-juliao-sarmento;telefone;218 383 350;geral;;;;comum:cultura/diretorio.json
 sala-lx-pavilhao-preto-do-museu-de-lisboa;telefone;217 513 200;geral;;;2026-11-15;comum:comum/lugares.json
-sala-lx-pingo-doce-da-graca-royal-cine;telefone;938 875 453;geral;;;2026-11-15;comum:comum/lugares.json
+sala-lx-pingo-doce-da-graca-royal-cine;telefone;938 875 453;geral;;;;comum:cultura/diretorio.json
 sala-lx-polo-cultural-gaivotas-boavista;telefone;218 172 600;geral;;;;comum:cultura/diretorio.json
 sala-lx-posto-de-informacao-e-promocao-turistica-da-madeira;telefone;924 765 221;geral;;;2026-11-15;comum:comum/lugares.json
 sala-lx-praca-de-toiros-do-campo-pequeno;telefone;217 998 450;geral;;;;comum:cultura/diretorio.json
@@ -9478,7 +9474,6 @@ sala-lx-teatro-armando-cortez;telefone;217 110 895;geral;;;;comum:cultura/direto
 sala-lx-teatro-bocage;telefone;912 449 909;geral;;;;comum:cultura/diretorio.json
 sala-lx-teatro-camoes;telefone;218 923 470;geral;;;;comum:cultura/diretorio.json
 sala-lx-teatro-cinearte;telefone;213 965 360;geral;;;;comum:cultura/diretorio.json
-sala-lx-teatro-da-luz-dom-luiz-filipe;telefone;211 536 034;geral;;;;comum:cultura/diretorio.json
 sala-lx-teatro-da-trindade-2;telefone;213 423 200;geral;;;;comum:cultura/diretorio.json
 sala-lx-teatro-do-bairro;telefone;213 473 358;geral;;;2026-11-15;comum:comum/lugares.json
 sala-lx-teatro-meridional;telefone;919 991 213;geral;;;;comum:cultura/diretorio.json
