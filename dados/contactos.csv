@@ -887,7 +887,8 @@ cm-santo-tirso;email;santotirso@cm-stirso.pt;geral;;;;asfeiras:camaras.csv
 cm-santo-tirso;facebook;https://www.facebook.com/CMSantoTirso;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 cm-santo-tirso;instagram;https://www.instagram.com/municipio_de_santo_tirso;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 cm-santo-tirso;telefone;252 830 400;geral;;;;asfeiras:camaras.csv
-cm-sao-bras-de-alportel;email;camara@cm-sbras.pt;geral;falhou;"envio falhou: o servidor de email respondeu: 451 4.7.1 Ratelimit ""hostinger_out_ratelimit"" exceeded for key ""RLjghr7tiwptm54qma5ebnz7y1"" em 2026-10-09";;asfeiras:camaras.csv
+cm-sao-bras-de-alportel;email;geral@cm-sbras.pt;geral;;indicado pela Junta de Freguesia de São Brás de Alportel (2026-11-17);2026-11-17;asfeiras:camaras.csv
+cm-sao-bras-de-alportel;email;camara@cm-sbras.pt;alternativo;falhou;"envio falhou: o servidor de email respondeu: 451 4.7.1 Ratelimit ""hostinger_out_ratelimit"" exceeded for key ""RLjghr7tiwptm54qma5ebnz7y1"" em 2026-10-09";;asfeiras:camaras_emails_alt.csv
 cm-sao-bras-de-alportel;facebook;https://www.facebook.com/SBAlportel.Municipio;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 cm-sao-bras-de-alportel;instagram;https://www.instagram.com/municipiosaobrasdealportel;oficial;;;2026-11-01;asfeiras:recolha/redes_sociais.csv
 cm-sao-bras-de-alportel;telefone;289 840 000;geral;;;;asfeiras:camaras.csv
